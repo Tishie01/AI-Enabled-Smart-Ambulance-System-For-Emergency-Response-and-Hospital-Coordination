@@ -1,0 +1,31 @@
+{
+  "Heart Attack": {
+    "Mild": "Initiate antiplatelet therapy such as low-dose aspirin and lifestyle modification under cardiology supervision.",
+    "Moderate": "Administer dual antiplatelet therapy, beta blockers, ACE inhibitors and continuous cardiac monitoring.",
+    "Severe": "Emergency cardiac management including aspirin, nitroglycerin, oxygen therapy and urgent coronary reperfusion therapy."
+  },
+
+  "Stroke": {
+    "Mild": "Begin antiplatelet therapy and initiate early neurological rehabilitation.",
+    "Moderate": "Administer antiplatelet or anticoagulant therapy with controlled blood pressure management.",
+    "Severe": "Emergency stroke management including thrombolytic therapy or mechanical thrombectomy."
+  },
+
+  "Pneumonia": {
+    "Mild": "Oral antibiotic therapy with hydration and supportive respiratory care.",
+    "Moderate": "Broad spectrum antibiotics with oxygen therapy and clinical monitoring.",
+    "Severe": "Intravenous antibiotics with respiratory support and intensive monitoring."
+  },
+
+  "Asthma Attack": {
+    "Mild": "Short-acting bronchodilator inhaler therapy and trigger avoidance.",
+    "Moderate": "Nebulized bronchodilators with systemic corticosteroids.",
+    "Severe": "High dose bronchodilators, systemic corticosteroids and oxygen therapy."
+  },
+
+  "Fever": {
+    "Mild": "Antipyretic medication such as paracetamol with hydration.",
+    "Moderate": "Antipyretics with fluid management and antimicrobial therapy if required.",
+    "Severe": "Aggressive fever management with IV fluids and targeted antimicrobial therapy."
+  }
+}

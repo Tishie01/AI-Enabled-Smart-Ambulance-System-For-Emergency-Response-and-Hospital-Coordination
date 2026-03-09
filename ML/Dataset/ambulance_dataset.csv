@@ -1,0 +1,1342 @@
+Patient_ID,Age,Gender,Heart_Rate,BP_Systolic,BP_Diastolic,SpO2,Temperature,Clinical_Observations,Predicted_Disease,Severity_Level
+P001,29,Male,100,144,110,85,37.9,Chest pain,Stroke,Severe
+P002,66,Male,102,106,70,92,36.9,Fatigue,Asthma Attack,Severe
+P003,25,Male,108,175,99,98,39.2,Fever,Fever,Severe
+P004,44,Male,136,130,83,90,37.7,Shortness of breath,Pneumonia,Moderate
+P005,63,Male,69,112,94,92,39.1,Shortness of breath,Heart Attack,Moderate
+P006,16,Male,109,147,111,93,36.7,Cough,Asthma Attack,Severe
+P007,59,Female,114,104,82,90,36.7,Dizziness,Pneumonia,Severe
+P008,81,Female,107,96,102,87,37.7,Chest pain,Stroke,Severe
+P009,73,Male,82,93,63,88,37.8,Dizziness,Heart Attack,Mild
+P010,27,Male,75,142,103,87,37.6,Fatigue,Fever,Moderate
+P011,12,Male,73,143,66,90,39,Dizziness,Stroke,Mild
+P012,22,Female,110,145,98,90,39.4,Shortness of breath,Asthma Attack,Moderate
+P013,69,Female,109,175,98,90,36.4,Dizziness,Stroke,Mild
+P014,5,Female,132,136,70,99,38.4,Fatigue,Heart Attack,Severe
+P015,74,Male,63,114,80,97,39.8,Chest pain,Pneumonia,Mild
+P016,15,Female,104,174,66,98,38.9,Dizziness,Heart Attack,Moderate
+P017,68,Female,74,117,87,91,39.5,Fatigue,Heart Attack,Moderate
+P018,17,Male,149,101,119,97,39.3,Shortness of breath,Fever,Severe
+P019,1,Female,112,179,95,92,36.6,Dizziness,Asthma Attack,Severe
+P020,10,Male,127,94,71,91,36.7,Chest pain,Stroke,Severe
+P021,46,Female,100,127,88,87,36.2,Dizziness,Heart Attack,Severe
+P022,71,Male,73,122,60,98,39.2,Fever,Heart Attack,Mild
+P023,5,Female,95,102,100,97,39.3,Dizziness,Fever,Moderate
+P024,21,Male,110,160,119,99,37.3,Chest pain,Fever,Mild
+P025,43,Male,124,172,94,90,38.2,Cough,Pneumonia,Severe
+P026,67,Female,105,119,103,85,38.8,Dizziness,Stroke,Severe
+P027,53,Female,82,179,65,96,40,Fatigue,Asthma Attack,Moderate
+P028,10,Male,93,178,67,90,37.8,Fever,Stroke,Moderate
+P029,29,Male,74,141,109,86,38.3,Cough,Heart Attack,Severe
+P030,82,Female,141,171,93,92,39.6,Dizziness,Stroke,Severe
+P031,72,Female,77,139,103,86,38.6,Shortness of breath,Fever,Moderate
+P032,53,Female,133,142,117,88,39.1,Chest pain,Fever,Severe
+P033,42,Female,94,98,84,91,36.3,Chest pain,Heart Attack,Severe
+P034,71,Female,120,158,67,93,36.9,Shortness of breath,Heart Attack,Severe
+P035,65,Female,127,101,85,96,39.3,Dizziness,Heart Attack,Severe
+P036,83,Male,83,96,115,97,39,Fatigue,Pneumonia,Severe
+P037,3,Male,63,147,104,85,36.5,Cough,Heart Attack,Mild
+P038,39,Male,89,121,77,96,39.3,Dizziness,Heart Attack,Severe
+P039,54,Male,110,179,88,89,37,Shortness of breath,Asthma Attack,Severe
+P040,35,Female,144,160,80,89,38,Cough,Heart Attack,Severe
+P041,63,Male,86,166,61,97,37.2,Fatigue,Heart Attack,Mild
+P042,1,Male,110,93,76,99,39.3,Fever,Fever,Moderate
+P043,25,Male,60,135,107,86,37.2,Fever,Stroke,Moderate
+P044,6,Male,130,122,68,87,36.2,Fatigue,Fever,Moderate
+P045,77,Male,89,170,93,85,36.4,Fatigue,Fever,Mild
+P046,87,Female,65,125,109,91,39.8,Chest pain,Pneumonia,Mild
+P047,80,Male,108,134,92,87,36,Chest pain,Fever,Moderate
+P048,66,Female,123,117,110,92,36.8,Shortness of breath,Stroke,Severe
+P049,25,Female,77,131,70,95,37.5,Fever,Stroke,Mild
+P050,17,Male,63,97,68,85,38.8,Chest pain,Heart Attack,Severe
+P051,43,Female,80,158,84,91,36.1,Cough,Asthma Attack,Mild
+P052,55,Male,126,158,110,90,39.3,Shortness of breath,Stroke,Moderate
+P053,88,Female,102,144,105,89,37.7,Fatigue,Fever,Mild
+P054,70,Female,104,134,111,95,39.3,Chest pain,Asthma Attack,Mild
+P055,35,Female,90,179,103,86,37.3,Chest pain,Stroke,Severe
+P056,78,Male,142,153,78,94,39.6,Dizziness,Fever,Severe
+P057,81,Male,87,120,109,91,37,Fatigue,Pneumonia,Severe
+P058,83,Male,140,98,71,89,37.3,Fever,Stroke,Mild
+P059,72,Female,60,146,102,94,39.3,Fever,Asthma Attack,Moderate
+P060,90,Female,68,122,77,99,39.6,Shortness of breath,Heart Attack,Severe
+P061,57,Female,110,179,79,85,36,Fatigue,Asthma Attack,Moderate
+P062,58,Female,136,155,112,95,37.2,Fatigue,Stroke,Mild
+P063,40,Female,129,163,99,96,36.7,Fever,Fever,Severe
+P064,49,Male,65,111,62,88,38.7,Fever,Pneumonia,Mild
+P065,61,Male,91,122,108,94,37.8,Chest pain,Pneumonia,Mild
+P066,55,Female,76,138,113,91,38.3,Fever,Heart Attack,Mild
+P067,53,Female,108,151,96,93,37.6,Fever,Pneumonia,Severe
+P068,45,Male,123,161,81,97,36.1,Dizziness,Asthma Attack,Moderate
+P069,3,Male,138,129,103,97,38.8,Cough,Stroke,Severe
+P070,50,Male,103,90,115,96,37,Fever,Heart Attack,Moderate
+P071,59,Female,134,121,111,96,39,Fever,Pneumonia,Moderate
+P072,17,Female,137,131,101,90,36.8,Fever,Asthma Attack,Severe
+P073,44,Male,73,119,97,89,36.6,Shortness of breath,Asthma Attack,Mild
+P074,47,Female,134,110,112,98,39.9,Shortness of breath,Fever,Moderate
+P075,56,Female,94,153,64,87,37.1,Dizziness,Stroke,Moderate
+P076,65,Female,73,165,94,86,39.2,Shortness of breath,Asthma Attack,Severe
+P077,17,Female,60,138,75,85,36.8,Shortness of breath,Pneumonia,Mild
+P078,89,Male,143,111,82,96,39.6,Fever,Heart Attack,Moderate
+P079,66,Male,104,102,111,87,37.9,Shortness of breath,Fever,Moderate
+P080,48,Female,75,130,116,95,36.8,Fatigue,Pneumonia,Mild
+P081,27,Female,67,92,85,98,39.7,Shortness of breath,Heart Attack,Moderate
+P082,56,Male,128,92,111,90,39,Cough,Heart Attack,Moderate
+P083,86,Female,120,151,60,98,37.6,Fever,Heart Attack,Mild
+P084,34,Male,73,178,83,95,36.3,Chest pain,Heart Attack,Severe
+P085,30,Female,141,154,87,88,38.1,Fever,Stroke,Moderate
+P086,19,Male,142,100,67,90,37.4,Dizziness,Stroke,Mild
+P087,68,Female,103,133,77,86,36.9,Fever,Pneumonia,Moderate
+P088,89,Female,127,177,97,87,39.2,Dizziness,Heart Attack,Severe
+P089,89,Male,88,104,101,99,39.5,Shortness of breath,Stroke,Mild
+P090,57,Male,147,149,99,87,36.3,Shortness of breath,Stroke,Severe
+P091,78,Male,138,150,92,96,39.2,Shortness of breath,Heart Attack,Moderate
+P092,49,Male,111,148,84,88,38.5,Chest pain,Fever,Moderate
+P093,70,Male,64,118,95,86,36.5,Chest pain,Fever,Moderate
+P094,21,Female,97,118,102,99,37.1,Shortness of breath,Heart Attack,Moderate
+P095,71,Female,94,177,75,93,37,Fever,Pneumonia,Moderate
+P096,5,Male,62,137,78,89,36.5,Fatigue,Stroke,Moderate
+P097,12,Female,140,157,108,90,39.9,Shortness of breath,Asthma Attack,Severe
+P098,58,Female,74,163,72,93,39.6,Chest pain,Pneumonia,Severe
+P099,35,Female,130,121,107,98,39.2,Shortness of breath,Stroke,Mild
+P100,73,Male,141,103,94,86,36.6,Dizziness,Asthma Attack,Severe
+P101,86,Female,76,91,93,95,38.6,Cough,Stroke,Severe
+P102,55,Male,75,130,116,88,36.2,Dizziness,Asthma Attack,Moderate
+P103,16,Female,116,129,117,89,36.5,Dizziness,Pneumonia,Severe
+P104,4,Male,74,168,117,92,38.6,Chest pain,Stroke,Severe
+P105,46,Male,69,178,94,87,38.4,Fever,Asthma Attack,Moderate
+P106,32,Female,101,155,117,86,38.1,Fatigue,Heart Attack,Moderate
+P107,60,Male,68,129,74,89,39,Dizziness,Stroke,Moderate
+P108,58,Female,76,169,84,98,36.1,Shortness of breath,Asthma Attack,Severe
+P109,84,Male,115,115,63,85,37.4,Shortness of breath,Asthma Attack,Severe
+P110,13,Male,89,97,71,94,36.4,Chest pain,Heart Attack,Mild
+P111,14,Female,103,104,112,87,38.4,Fever,Asthma Attack,Moderate
+P112,17,Female,92,169,82,93,37.8,Chest pain,Stroke,Severe
+P113,64,Female,115,147,69,88,38.8,Dizziness,Fever,Severe
+P114,87,Male,140,111,97,87,36.8,Cough,Fever,Severe
+P115,44,Male,120,177,71,89,38.1,Fever,Stroke,Severe
+P116,46,Male,140,164,71,90,38.5,Shortness of breath,Heart Attack,Mild
+P117,48,Male,66,110,83,94,37.8,Shortness of breath,Asthma Attack,Mild
+P118,20,Female,76,157,80,88,38.4,Fatigue,Heart Attack,Severe
+P119,4,Male,125,101,63,87,36.6,Dizziness,Heart Attack,Mild
+P120,66,Female,62,98,111,85,37.7,Shortness of breath,Asthma Attack,Moderate
+P121,31,Male,113,119,80,99,37.3,Chest pain,Heart Attack,Mild
+P122,53,Female,84,152,67,85,36.3,Dizziness,Stroke,Severe
+P123,45,Female,64,174,113,90,36.5,Cough,Fever,Mild
+P124,30,Female,101,92,73,89,37.7,Cough,Pneumonia,Severe
+P125,6,Male,72,144,96,86,36.8,Fatigue,Heart Attack,Severe
+P126,50,Female,102,160,74,97,36.4,Cough,Fever,Severe
+P127,19,Male,129,101,99,94,37,Cough,Asthma Attack,Severe
+P128,33,Female,69,94,118,92,38.7,Fever,Asthma Attack,Severe
+P129,68,Male,114,107,72,96,36.4,Cough,Pneumonia,Mild
+P130,73,Female,98,165,99,90,36.8,Dizziness,Asthma Attack,Moderate
+P131,81,Female,123,179,101,97,37.4,Chest pain,Heart Attack,Moderate
+P132,47,Female,126,165,111,90,36,Shortness of breath,Heart Attack,Severe
+P133,88,Female,63,109,79,96,38.6,Chest pain,Stroke,Mild
+P134,63,Female,139,175,76,95,39.7,Shortness of breath,Asthma Attack,Mild
+P135,32,Male,148,153,78,90,38,Fatigue,Asthma Attack,Mild
+P136,41,Male,112,158,91,99,38.2,Fever,Fever,Moderate
+P137,87,Male,96,112,69,98,39.5,Cough,Fever,Severe
+P138,66,Female,139,129,89,87,38.4,Fatigue,Asthma Attack,Severe
+P139,69,Female,69,142,93,96,36.9,Fever,Pneumonia,Mild
+P140,54,Male,98,173,75,96,39.5,Shortness of breath,Stroke,Severe
+P141,18,Male,141,162,104,89,36.3,Chest pain,Heart Attack,Moderate
+P142,26,Male,90,135,116,96,39.5,Cough,Stroke,Mild
+P143,36,Female,77,133,94,85,36.1,Fatigue,Asthma Attack,Mild
+P144,87,Male,61,149,108,85,38.1,Chest pain,Stroke,Moderate
+P145,17,Male,113,171,95,89,37.6,Fever,Fever,Mild
+P146,63,Male,121,139,78,95,39.2,Shortness of breath,Stroke,Severe
+P147,66,Male,139,156,66,89,36.1,Fever,Stroke,Moderate
+P148,59,Male,79,161,64,93,37.4,Cough,Heart Attack,Severe
+P149,47,Male,68,121,67,88,36.8,Dizziness,Stroke,Moderate
+P150,39,Male,130,153,111,95,37.1,Dizziness,Pneumonia,Moderate
+P151,53,Female,149,117,108,92,37.9,Dizziness,Fever,Mild
+P152,53,Male,125,152,94,86,39,Fever,Pneumonia,Moderate
+P153,59,Male,66,148,67,87,38.9,Dizziness,Asthma Attack,Mild
+P154,46,Male,83,131,117,97,37.5,Chest pain,Stroke,Severe
+P155,52,Female,87,96,81,90,39.4,Shortness of breath,Heart Attack,Mild
+P156,5,Male,126,92,107,85,39.6,Fatigue,Heart Attack,Moderate
+P157,23,Male,100,108,96,93,37.3,Dizziness,Fever,Moderate
+P158,83,Male,128,141,106,98,37.4,Dizziness,Fever,Severe
+P159,72,Female,123,160,112,94,38.9,Cough,Pneumonia,Severe
+P160,31,Female,144,156,108,92,36.2,Fever,Pneumonia,Moderate
+P161,81,Female,66,179,117,95,37.3,Fever,Asthma Attack,Moderate
+P162,90,Female,84,121,107,88,36.6,Chest pain,Asthma Attack,Severe
+P163,52,Male,124,178,89,96,36.3,Dizziness,Heart Attack,Mild
+P164,43,Male,82,114,116,87,38.9,Cough,Stroke,Mild
+P165,19,Female,86,133,114,94,36.2,Shortness of breath,Asthma Attack,Severe
+P166,73,Male,144,124,62,85,37.2,Cough,Asthma Attack,Moderate
+P167,23,Female,147,112,115,98,36,Fatigue,Fever,Mild
+P168,6,Male,131,176,63,97,39.1,Fatigue,Heart Attack,Severe
+P169,81,Female,128,132,110,90,38.3,Chest pain,Stroke,Mild
+P170,75,Male,102,175,111,95,38.1,Dizziness,Pneumonia,Moderate
+P171,29,Female,100,153,69,96,36.3,Shortness of breath,Stroke,Mild
+P172,41,Female,120,118,86,88,36.9,Fatigue,Heart Attack,Mild
+P173,78,Female,82,100,99,97,38.8,Shortness of breath,Pneumonia,Severe
+P174,61,Male,96,96,115,96,36.4,Fever,Asthma Attack,Moderate
+P175,61,Male,78,167,71,86,37.6,Fever,Heart Attack,Severe
+P176,26,Female,137,93,60,91,39.1,Fever,Stroke,Moderate
+P177,32,Female,146,109,95,89,39.2,Shortness of breath,Pneumonia,Mild
+P178,37,Male,142,175,75,92,39.7,Dizziness,Fever,Moderate
+P179,11,Female,107,166,64,89,38.5,Dizziness,Stroke,Severe
+P180,6,Male,111,143,109,95,39.1,Cough,Heart Attack,Mild
+P181,81,Female,75,91,119,99,37.9,Fever,Heart Attack,Mild
+P182,58,Male,78,143,76,98,38.4,Fever,Stroke,Moderate
+P183,1,Male,90,92,113,88,36.3,Fever,Fever,Moderate
+P184,86,Male,129,129,83,87,39.5,Fatigue,Stroke,Mild
+P185,24,Male,116,133,75,87,37.9,Fatigue,Asthma Attack,Moderate
+P186,58,Female,61,142,114,90,38.7,Fever,Pneumonia,Mild
+P187,71,Female,98,177,88,97,39.6,Fever,Stroke,Mild
+P188,65,Female,66,114,85,88,38.4,Shortness of breath,Heart Attack,Severe
+P189,17,Male,93,117,66,95,39.7,Shortness of breath,Pneumonia,Severe
+P190,45,Female,138,110,88,88,36.8,Fever,Pneumonia,Moderate
+P191,84,Female,94,109,107,90,36.1,Shortness of breath,Heart Attack,Mild
+P192,72,Female,68,95,76,94,39.2,Fever,Stroke,Moderate
+P193,19,Female,110,91,86,94,39.5,Cough,Asthma Attack,Mild
+P194,90,Male,80,148,111,91,36.9,Chest pain,Fever,Mild
+P195,52,Female,99,143,83,92,38.7,Dizziness,Stroke,Moderate
+P196,24,Female,111,138,89,87,38.9,Shortness of breath,Pneumonia,Severe
+P197,35,Female,128,125,104,85,37.3,Shortness of breath,Heart Attack,Mild
+P198,66,Male,121,92,67,92,37.6,Dizziness,Asthma Attack,Moderate
+P199,51,Female,140,102,109,85,36.8,Shortness of breath,Fever,Mild
+P200,33,Female,113,90,116,87,39.7,Fever,Stroke,Moderate
+P201,86,Male,99,124,112,93,39.9,Dizziness,Fever,Moderate
+P202,15,Female,67,117,69,88,39.5,Cough,Fever,Severe
+P203,78,Male,130,172,106,88,37.8,Cough,Heart Attack,Moderate
+P204,7,Male,75,104,103,88,37.2,Cough,Fever,Moderate
+P205,38,Female,90,154,87,94,37.8,Fatigue,Asthma Attack,Moderate
+P206,18,Female,67,137,70,91,38.5,Shortness of breath,Heart Attack,Severe
+P207,27,Male,66,150,113,88,37.6,Cough,Fever,Moderate
+P208,31,Male,69,152,115,87,38.6,Cough,Asthma Attack,Severe
+P209,55,Female,82,157,107,94,38.5,Fatigue,Stroke,Moderate
+P210,30,Female,119,91,100,86,36.2,Fever,Pneumonia,Mild
+P211,56,Female,71,94,90,92,39.8,Fatigue,Heart Attack,Moderate
+P212,7,Male,98,154,91,89,37.6,Cough,Heart Attack,Mild
+P213,66,Male,75,95,114,95,39,Fever,Fever,Mild
+P214,38,Male,71,148,86,98,38.5,Dizziness,Pneumonia,Mild
+P215,31,Male,87,163,74,85,37.7,Fever,Asthma Attack,Mild
+P216,73,Male,95,127,75,85,38.9,Chest pain,Asthma Attack,Mild
+P217,17,Male,106,158,65,96,37,Shortness of breath,Fever,Mild
+P218,86,Male,148,144,77,97,38.9,Chest pain,Stroke,Severe
+P219,63,Female,88,118,119,94,36.4,Chest pain,Fever,Severe
+P220,42,Female,104,177,103,86,38,Shortness of breath,Heart Attack,Moderate
+P221,70,Female,80,128,69,87,38.6,Fever,Stroke,Moderate
+P222,84,Male,75,116,72,88,39.1,Fatigue,Asthma Attack,Moderate
+P223,52,Female,141,170,77,98,39.1,Shortness of breath,Heart Attack,Moderate
+P224,38,Male,142,147,66,93,37.8,Shortness of breath,Heart Attack,Moderate
+P225,71,Male,93,109,90,90,39.1,Dizziness,Heart Attack,Severe
+P226,5,Female,86,164,67,95,39.1,Chest pain,Fever,Mild
+P227,74,Male,101,101,83,87,36.9,Chest pain,Asthma Attack,Severe
+P228,69,Male,97,157,83,85,37.8,Chest pain,Fever,Moderate
+P229,40,Female,149,106,64,88,36.1,Chest pain,Fever,Mild
+P230,27,Female,124,117,77,99,36.4,Fatigue,Stroke,Moderate
+P231,8,Female,123,154,78,93,36.2,Chest pain,Stroke,Moderate
+P232,8,Male,87,127,106,87,37.3,Dizziness,Heart Attack,Moderate
+P233,13,Male,144,172,97,87,36.9,Cough,Stroke,Severe
+P234,71,Male,104,118,67,85,38.5,Cough,Stroke,Moderate
+P235,77,Male,84,96,96,90,39.8,Dizziness,Heart Attack,Severe
+P236,57,Male,109,150,113,88,39.9,Fatigue,Pneumonia,Moderate
+P237,32,Male,132,137,85,86,36.6,Cough,Asthma Attack,Mild
+P238,62,Female,119,136,79,89,38.7,Fever,Asthma Attack,Moderate
+P239,24,Female,101,130,101,90,36.3,Shortness of breath,Heart Attack,Moderate
+P240,47,Male,137,108,91,94,39.7,Shortness of breath,Pneumonia,Mild
+P241,47,Female,119,155,64,89,38.4,Dizziness,Stroke,Severe
+P242,12,Male,125,164,94,97,36.8,Cough,Pneumonia,Moderate
+P243,54,Female,107,174,60,97,39.3,Cough,Pneumonia,Mild
+P244,60,Male,140,115,107,94,38.9,Cough,Heart Attack,Severe
+P245,88,Male,134,125,72,88,38,Chest pain,Fever,Moderate
+P246,2,Female,91,103,68,93,36.1,Fever,Asthma Attack,Mild
+P247,4,Female,119,138,65,93,37,Chest pain,Stroke,Moderate
+P248,42,Male,117,153,102,87,36.7,Cough,Fever,Moderate
+P249,77,Female,146,156,96,98,39.8,Fever,Stroke,Moderate
+P250,40,Female,97,157,103,94,39.1,Fatigue,Stroke,Severe
+P251,68,Male,119,166,111,95,37.2,Dizziness,Heart Attack,Severe
+P252,12,Male,94,156,90,88,36.4,Fever,Fever,Severe
+P253,79,Female,106,156,106,95,39.8,Shortness of breath,Heart Attack,Mild
+P254,16,Male,72,159,110,99,38.6,Fever,Fever,Mild
+P255,89,Female,133,173,95,98,39.1,Fatigue,Fever,Moderate
+P256,51,Female,136,155,78,89,38.5,Fever,Heart Attack,Mild
+P257,52,Female,133,128,81,91,38.2,Fever,Heart Attack,Severe
+P258,35,Female,135,156,90,98,38.8,Chest pain,Asthma Attack,Severe
+P259,82,Female,132,178,115,92,38.2,Cough,Fever,Mild
+P260,26,Female,133,115,73,93,37.8,Shortness of breath,Fever,Mild
+P261,48,Male,128,124,77,96,39.6,Fatigue,Heart Attack,Mild
+P262,40,Male,85,130,111,93,39.4,Shortness of breath,Pneumonia,Severe
+P263,84,Male,110,99,63,97,39.5,Cough,Stroke,Mild
+P264,20,Male,120,105,96,90,37.1,Cough,Pneumonia,Severe
+P265,22,Male,119,129,78,92,39.3,Chest pain,Pneumonia,Mild
+P266,88,Male,75,129,94,97,39.5,Chest pain,Heart Attack,Mild
+P267,88,Male,73,159,115,93,37.3,Chest pain,Pneumonia,Severe
+P268,21,Male,121,117,106,95,37,Fatigue,Fever,Mild
+P269,57,Male,100,116,75,85,37.1,Shortness of breath,Asthma Attack,Moderate
+P270,48,Male,82,133,95,91,38.5,Fever,Pneumonia,Severe
+P271,90,Female,96,177,114,94,37.1,Chest pain,Heart Attack,Mild
+P272,41,Male,130,135,65,88,39.5,Shortness of breath,Asthma Attack,Moderate
+P273,2,Female,83,102,89,87,38.3,Chest pain,Fever,Mild
+P274,7,Female,144,164,79,93,38.1,Shortness of breath,Asthma Attack,Moderate
+P275,86,Male,90,127,118,87,38.2,Fever,Heart Attack,Mild
+P276,65,Female,82,100,68,88,37,Fatigue,Pneumonia,Mild
+P277,44,Male,134,151,79,91,38.9,Dizziness,Pneumonia,Severe
+P278,7,Female,147,106,94,90,36.9,Cough,Heart Attack,Severe
+P279,17,Female,113,141,104,93,37.7,Fever,Asthma Attack,Moderate
+P280,13,Female,99,127,100,95,37,Fever,Stroke,Severe
+P281,21,Female,144,104,116,98,38.7,Dizziness,Asthma Attack,Mild
+P282,11,Male,70,168,61,93,36.8,Shortness of breath,Fever,Mild
+P283,44,Male,112,124,62,85,39,Dizziness,Asthma Attack,Severe
+P284,56,Male,107,165,114,91,39.3,Cough,Stroke,Moderate
+P285,7,Female,62,173,118,86,37.1,Fatigue,Pneumonia,Mild
+P286,86,Male,72,110,103,97,36.9,Fatigue,Heart Attack,Severe
+P287,20,Male,77,178,87,89,39.4,Fever,Fever,Mild
+P288,36,Female,60,111,117,99,38,Cough,Fever,Moderate
+P289,24,Female,69,136,105,98,37.6,Chest pain,Asthma Attack,Moderate
+P290,20,Male,91,103,98,96,38.7,Dizziness,Asthma Attack,Mild
+P291,72,Female,117,125,82,95,39.1,Dizziness,Fever,Moderate
+P292,11,Female,126,109,60,90,37.7,Fever,Stroke,Mild
+P293,8,Male,67,103,108,96,37,Shortness of breath,Asthma Attack,Severe
+P294,72,Male,91,157,82,99,36.1,Cough,Pneumonia,Severe
+P295,4,Female,97,178,118,85,39.6,Shortness of breath,Fever,Moderate
+P296,25,Female,85,97,97,94,39,Chest pain,Fever,Severe
+P297,9,Male,146,159,106,85,39.1,Fever,Asthma Attack,Moderate
+P298,89,Female,71,169,77,91,40,Chest pain,Stroke,Moderate
+P299,54,Female,147,99,113,86,38,Shortness of breath,Heart Attack,Moderate
+P300,5,Male,122,90,77,94,38.5,Cough,Heart Attack,Severe
+P301,14,Female,108,167,92,96,36.4,Fatigue,Asthma Attack,Severe
+P302,80,Male,128,139,60,98,37,Fever,Stroke,Moderate
+P303,3,Male,85,125,72,91,36.9,Cough,Pneumonia,Severe
+P304,71,Female,80,163,87,86,39,Fatigue,Asthma Attack,Mild
+P305,40,Male,96,123,114,90,37.4,Dizziness,Heart Attack,Mild
+P306,10,Female,147,106,63,88,39.8,Chest pain,Heart Attack,Mild
+P307,12,Male,119,150,96,87,36.9,Shortness of breath,Heart Attack,Severe
+P308,28,Male,99,130,109,97,36.6,Shortness of breath,Fever,Moderate
+P309,23,Female,148,93,79,95,36.4,Dizziness,Pneumonia,Moderate
+P310,37,Male,78,90,83,90,39.4,Cough,Heart Attack,Severe
+P311,52,Male,145,111,69,97,38.7,Fatigue,Heart Attack,Moderate
+P312,32,Male,83,128,95,97,39.1,Cough,Heart Attack,Severe
+P313,76,Male,143,175,82,97,36.7,Fever,Stroke,Moderate
+P314,72,Male,120,121,79,94,37.9,Shortness of breath,Fever,Moderate
+P315,18,Female,102,142,73,96,37.8,Shortness of breath,Heart Attack,Mild
+P316,90,Female,131,114,77,94,39.9,Fatigue,Fever,Mild
+P317,61,Female,145,97,76,97,38.4,Fatigue,Stroke,Mild
+P318,77,Female,74,167,88,91,37.6,Fever,Pneumonia,Mild
+P319,17,Female,120,104,95,85,36.6,Dizziness,Asthma Attack,Mild
+P320,58,Male,87,103,70,99,38.2,Dizziness,Fever,Severe
+P321,31,Female,62,124,68,92,38,Fatigue,Asthma Attack,Moderate
+P322,90,Female,92,132,100,90,37,Fever,Fever,Severe
+P323,19,Female,114,128,105,96,37.8,Chest pain,Stroke,Severe
+P324,71,Female,89,145,96,96,39.7,Cough,Pneumonia,Severe
+P325,41,Male,114,94,115,93,36,Chest pain,Pneumonia,Mild
+P326,66,Male,69,145,106,93,36.9,Fever,Pneumonia,Mild
+P327,82,Male,112,128,109,94,37.2,Dizziness,Heart Attack,Severe
+P328,5,Male,120,109,98,92,37.4,Shortness of breath,Asthma Attack,Mild
+P329,90,Female,87,173,93,90,39.5,Dizziness,Stroke,Severe
+P330,48,Female,123,160,93,88,38.1,Dizziness,Stroke,Severe
+P331,58,Female,114,178,119,90,37.5,Cough,Pneumonia,Mild
+P332,41,Male,145,143,112,97,39.2,Fatigue,Pneumonia,Moderate
+P333,52,Female,71,130,98,95,38.5,Cough,Fever,Mild
+P334,18,Male,131,124,89,97,39.6,Fatigue,Fever,Severe
+P335,50,Male,148,92,106,93,37,Cough,Pneumonia,Mild
+P336,47,Male,120,142,87,92,37.5,Chest pain,Heart Attack,Moderate
+P337,83,Female,103,90,115,86,39.8,Chest pain,Stroke,Severe
+P338,29,Male,136,101,77,96,39.9,Dizziness,Asthma Attack,Severe
+P339,31,Male,138,156,103,98,39.1,Shortness of breath,Asthma Attack,Mild
+P340,7,Female,94,125,99,89,38.8,Shortness of breath,Asthma Attack,Moderate
+P341,59,Female,134,175,114,96,39,Fever,Asthma Attack,Moderate
+P342,58,Female,140,164,99,93,36.1,Dizziness,Heart Attack,Moderate
+P343,77,Female,97,116,75,87,36.4,Fatigue,Asthma Attack,Moderate
+P344,43,Female,121,175,112,99,39.1,Cough,Stroke,Mild
+P345,36,Male,67,133,90,97,37.3,Fatigue,Heart Attack,Moderate
+P346,83,Female,99,111,119,97,39.1,Dizziness,Pneumonia,Moderate
+P347,76,Male,130,129,115,94,39.2,Fatigue,Stroke,Severe
+P348,15,Male,99,141,79,86,38,Chest pain,Stroke,Moderate
+P349,56,Female,61,127,85,99,37.1,Fever,Stroke,Severe
+P350,50,Male,71,156,69,89,37.7,Fever,Fever,Mild
+P351,32,Female,72,153,78,98,38.8,Fatigue,Stroke,Mild
+P352,6,Female,77,137,98,96,39.2,Cough,Heart Attack,Mild
+P353,86,Male,140,159,100,91,36.7,Fever,Stroke,Moderate
+P354,16,Male,144,130,108,88,39,Fever,Asthma Attack,Severe
+P355,88,Male,136,152,114,90,36.9,Cough,Fever,Mild
+P356,54,Male,102,143,101,93,37.1,Dizziness,Fever,Moderate
+P357,3,Female,122,134,105,85,39.2,Dizziness,Asthma Attack,Moderate
+P358,63,Female,99,149,67,99,40,Fatigue,Heart Attack,Mild
+P359,12,Male,142,120,118,95,39.1,Chest pain,Pneumonia,Mild
+P360,89,Male,136,91,78,92,38.3,Chest pain,Fever,Mild
+P361,50,Female,133,175,115,92,39,Dizziness,Pneumonia,Mild
+P362,20,Male,76,107,103,96,37.5,Shortness of breath,Asthma Attack,Severe
+P363,80,Male,101,109,94,85,38.5,Cough,Stroke,Moderate
+P364,82,Female,66,132,70,89,40,Dizziness,Asthma Attack,Severe
+P365,25,Female,121,171,61,86,39.7,Fever,Heart Attack,Moderate
+P366,36,Male,92,174,102,95,39.6,Shortness of breath,Heart Attack,Moderate
+P367,13,Female,84,140,110,87,36.4,Fatigue,Heart Attack,Mild
+P368,37,Female,101,132,104,87,38.1,Chest pain,Asthma Attack,Moderate
+P369,13,Male,113,97,86,99,36.7,Fever,Stroke,Severe
+P370,90,Male,133,153,95,87,39.9,Chest pain,Fever,Mild
+P371,30,Male,86,96,109,96,39.8,Shortness of breath,Pneumonia,Moderate
+P372,23,Male,66,152,103,98,38.4,Cough,Stroke,Severe
+P373,63,Male,125,160,103,87,39.6,Chest pain,Pneumonia,Moderate
+P374,48,Male,82,100,61,86,39.9,Dizziness,Fever,Severe
+P375,62,Male,148,122,77,86,38.4,Shortness of breath,Asthma Attack,Moderate
+P376,33,Female,141,91,110,91,38,Fatigue,Asthma Attack,Severe
+P377,7,Male,121,135,107,88,37.5,Fatigue,Fever,Severe
+P378,2,Female,110,120,105,91,36.1,Cough,Heart Attack,Mild
+P379,27,Male,96,99,85,93,37.9,Chest pain,Asthma Attack,Severe
+P380,57,Male,130,92,82,89,39.6,Fever,Asthma Attack,Severe
+P381,17,Female,114,123,87,94,38.4,Chest pain,Asthma Attack,Moderate
+P382,4,Male,93,173,61,92,37.3,Chest pain,Asthma Attack,Severe
+P383,39,Male,149,168,78,93,38.2,Dizziness,Pneumonia,Moderate
+P384,42,Female,71,160,68,98,37.1,Cough,Stroke,Mild
+P385,45,Female,129,144,98,97,36.6,Shortness of breath,Heart Attack,Mild
+P386,23,Female,64,99,97,86,37.8,Cough,Heart Attack,Severe
+P387,42,Female,92,160,84,88,39.9,Cough,Pneumonia,Mild
+P388,38,Female,110,148,117,85,37,Cough,Fever,Mild
+P389,21,Male,147,145,70,88,36.8,Shortness of breath,Asthma Attack,Moderate
+P390,10,Female,97,142,108,94,38.1,Dizziness,Pneumonia,Moderate
+P391,55,Female,86,179,94,88,39.3,Shortness of breath,Heart Attack,Severe
+P392,17,Female,64,113,106,89,39,Fever,Fever,Severe
+P393,44,Female,79,130,117,87,40,Dizziness,Heart Attack,Severe
+P394,56,Female,62,151,75,98,36.5,Fever,Stroke,Moderate
+P395,75,Female,129,130,92,95,37.2,Cough,Stroke,Mild
+P396,63,Female,136,103,112,94,39.4,Fever,Stroke,Moderate
+P397,83,Male,109,124,113,86,37.2,Fatigue,Heart Attack,Severe
+P398,13,Male,79,126,118,99,37,Shortness of breath,Pneumonia,Moderate
+P399,10,Female,81,111,65,92,38.5,Fever,Stroke,Mild
+P400,10,Female,65,145,99,95,37.8,Fever,Heart Attack,Severe
+P401,77,Female,84,108,76,93,39.6,Chest pain,Pneumonia,Severe
+P402,34,Female,111,164,91,94,37.3,Dizziness,Heart Attack,Severe
+P403,86,Male,104,136,73,97,39.6,Dizziness,Pneumonia,Mild
+P404,32,Male,141,153,64,92,37.8,Chest pain,Fever,Severe
+P405,7,Female,132,178,97,85,38.8,Shortness of breath,Pneumonia,Moderate
+P406,57,Female,67,91,116,89,38,Fatigue,Pneumonia,Severe
+P407,44,Female,66,173,118,88,39.8,Dizziness,Stroke,Severe
+P408,41,Female,126,145,80,91,39,Chest pain,Fever,Moderate
+P409,41,Female,127,100,115,94,36.7,Dizziness,Fever,Severe
+P410,35,Female,128,146,72,86,39,Shortness of breath,Stroke,Severe
+P411,32,Female,103,102,111,89,39.6,Chest pain,Heart Attack,Mild
+P412,14,Female,61,178,104,88,37.8,Cough,Fever,Moderate
+P413,75,Male,82,165,101,96,39.1,Shortness of breath,Pneumonia,Severe
+P414,64,Female,133,158,86,96,38.8,Fever,Stroke,Moderate
+P415,61,Female,82,135,65,91,36.9,Dizziness,Heart Attack,Severe
+P416,15,Male,149,171,111,88,37.1,Fever,Heart Attack,Mild
+P417,16,Male,94,104,78,88,39.4,Cough,Stroke,Severe
+P418,55,Female,80,177,72,90,39.9,Fever,Pneumonia,Mild
+P419,71,Male,91,131,60,85,39.7,Fever,Heart Attack,Severe
+P420,5,Male,81,143,77,96,37.2,Fatigue,Stroke,Severe
+P421,64,Female,98,98,69,99,36.6,Cough,Asthma Attack,Mild
+P422,70,Female,147,139,95,89,39,Fever,Fever,Severe
+P423,23,Female,146,157,104,97,37.4,Fatigue,Asthma Attack,Severe
+P424,41,Female,96,91,107,89,39.1,Fatigue,Asthma Attack,Severe
+P425,50,Female,148,142,66,98,39.8,Fever,Asthma Attack,Moderate
+P426,80,Female,64,135,78,87,37.2,Fever,Stroke,Severe
+P427,63,Female,98,178,77,95,37,Shortness of breath,Asthma Attack,Mild
+P428,55,Male,138,174,78,94,38.5,Chest pain,Heart Attack,Severe
+P429,75,Female,68,90,110,95,37,Chest pain,Heart Attack,Moderate
+P430,2,Female,116,104,111,85,39.3,Chest pain,Heart Attack,Moderate
+P431,16,Female,86,134,69,89,38,Dizziness,Fever,Mild
+P432,68,Male,97,173,72,87,39,Dizziness,Pneumonia,Severe
+P433,22,Female,123,118,86,87,37.3,Cough,Stroke,Severe
+P434,56,Female,83,169,114,89,38.2,Fatigue,Stroke,Severe
+P435,6,Female,130,109,107,87,36.4,Cough,Asthma Attack,Mild
+P436,50,Female,105,102,78,93,37.7,Chest pain,Asthma Attack,Moderate
+P437,62,Male,77,172,60,89,36.3,Cough,Fever,Moderate
+P438,53,Male,94,134,84,91,38.4,Fever,Pneumonia,Mild
+P439,31,Male,104,167,104,95,38.4,Shortness of breath,Stroke,Severe
+P440,8,Male,113,109,81,93,36.9,Dizziness,Fever,Mild
+P441,56,Male,134,104,111,85,37.1,Fever,Asthma Attack,Mild
+P442,61,Male,94,151,103,89,39,Dizziness,Heart Attack,Mild
+P443,60,Male,110,170,62,99,37.7,Fever,Stroke,Severe
+P444,84,Male,140,114,69,91,39.8,Fatigue,Pneumonia,Severe
+P445,60,Female,135,132,81,92,39,Fatigue,Heart Attack,Severe
+P446,21,Female,99,103,60,90,38.3,Fatigue,Fever,Mild
+P447,43,Male,103,140,71,92,38.1,Cough,Heart Attack,Severe
+P448,65,Female,76,107,109,85,38.8,Fatigue,Stroke,Moderate
+P449,33,Male,96,152,73,89,38.4,Chest pain,Pneumonia,Severe
+P450,62,Female,147,149,63,99,36.9,Shortness of breath,Fever,Mild
+P451,34,Female,109,109,63,85,36.9,Chest pain,Fever,Moderate
+P452,6,Female,119,154,98,98,38.1,Dizziness,Fever,Mild
+P453,4,Male,114,144,96,94,38.6,Fever,Asthma Attack,Moderate
+P454,83,Male,146,153,90,90,39.4,Chest pain,Heart Attack,Mild
+P455,2,Female,102,159,110,86,37.7,Shortness of breath,Fever,Moderate
+P456,33,Female,124,112,68,99,37.9,Chest pain,Stroke,Mild
+P457,61,Male,98,113,119,86,38.2,Fever,Heart Attack,Mild
+P458,33,Female,108,174,70,85,39.5,Fever,Fever,Severe
+P459,28,Female,83,140,118,99,36.7,Cough,Asthma Attack,Mild
+P460,43,Male,133,146,92,98,36.7,Shortness of breath,Stroke,Moderate
+P461,80,Male,146,177,66,85,37.8,Cough,Pneumonia,Moderate
+P462,44,Female,121,105,100,93,38.4,Fever,Stroke,Mild
+P463,66,Female,109,167,69,95,36,Chest pain,Fever,Mild
+P464,11,Male,60,142,83,86,39.7,Cough,Asthma Attack,Mild
+P465,39,Male,91,138,92,91,37.9,Cough,Heart Attack,Severe
+P466,76,Female,72,100,109,98,39.5,Cough,Asthma Attack,Moderate
+P467,46,Female,119,127,92,86,36.9,Shortness of breath,Heart Attack,Mild
+P468,62,Male,143,133,98,98,36.2,Dizziness,Pneumonia,Mild
+P469,79,Male,86,117,80,85,37.7,Chest pain,Stroke,Mild
+P470,88,Female,88,143,68,95,36.6,Chest pain,Asthma Attack,Severe
+P471,71,Male,104,145,99,86,39.4,Fatigue,Pneumonia,Moderate
+P472,86,Female,124,146,80,91,38.3,Chest pain,Stroke,Moderate
+P473,63,Female,122,161,108,97,37.5,Dizziness,Heart Attack,Moderate
+P474,34,Female,86,135,65,98,37.7,Fever,Pneumonia,Mild
+P475,43,Female,148,141,81,85,38,Dizziness,Fever,Moderate
+P476,41,Male,120,161,112,98,39.8,Dizziness,Fever,Severe
+P477,23,Male,110,133,74,86,36.5,Fatigue,Pneumonia,Moderate
+P478,50,Male,115,172,114,97,38.7,Fever,Heart Attack,Mild
+P479,61,Male,105,91,114,85,39.1,Chest pain,Heart Attack,Mild
+P480,39,Male,80,145,94,98,36.2,Chest pain,Pneumonia,Mild
+P481,22,Female,97,152,113,96,36.4,Cough,Fever,Mild
+P482,35,Female,69,134,106,96,37.1,Fatigue,Pneumonia,Moderate
+P483,52,Female,61,144,73,89,38.1,Fatigue,Stroke,Mild
+P484,66,Female,135,117,84,86,38.7,Shortness of breath,Heart Attack,Severe
+P485,74,Female,66,163,89,85,36.5,Shortness of breath,Asthma Attack,Moderate
+P486,84,Male,64,94,103,99,39.2,Fever,Pneumonia,Severe
+P487,33,Female,72,170,94,95,36.2,Fatigue,Heart Attack,Mild
+P488,44,Male,142,137,89,98,37.8,Chest pain,Pneumonia,Moderate
+P489,33,Male,90,129,116,94,38.6,Cough,Stroke,Moderate
+P490,7,Male,75,165,103,96,36.4,Cough,Asthma Attack,Moderate
+P491,43,Male,85,164,100,88,36.9,Shortness of breath,Asthma Attack,Mild
+P492,33,Male,113,113,77,95,37.2,Fatigue,Stroke,Mild
+P493,17,Female,111,138,72,97,39,Fatigue,Stroke,Mild
+P494,12,Female,65,149,86,94,39.4,Fatigue,Asthma Attack,Severe
+P495,53,Male,103,140,70,90,38,Shortness of breath,Pneumonia,Moderate
+P496,16,Male,86,169,115,91,36.4,Fever,Pneumonia,Mild
+P497,32,Female,89,93,97,89,39.1,Dizziness,Pneumonia,Moderate
+P498,17,Male,83,137,108,91,38.6,Fatigue,Fever,Moderate
+P499,81,Female,78,117,85,91,38.5,Cough,Heart Attack,Moderate
+P500,24,Female,123,118,79,94,36.6,Chest pain,Stroke,Moderate
+P501,22,Male,79,140,88,93,38.1,Fatigue,Heart Attack,Severe
+P502,41,Male,108,159,96,95,37.2,Dizziness,Asthma Attack,Mild
+P503,23,Female,97,105,93,89,37.6,Shortness of breath,Heart Attack,Mild
+P504,53,Female,78,110,104,93,38.9,Shortness of breath,Stroke,Severe
+P505,31,Female,138,121,89,96,39,Cough,Heart Attack,Moderate
+P506,72,Male,73,115,83,92,38.5,Shortness of breath,Asthma Attack,Moderate
+P507,80,Male,109,105,66,99,38.2,Fatigue,Pneumonia,Mild
+P508,32,Male,119,100,106,90,36.6,Dizziness,Pneumonia,Moderate
+P509,50,Female,125,96,98,89,38.2,Chest pain,Stroke,Mild
+P510,8,Male,118,123,82,98,37.3,Fatigue,Heart Attack,Severe
+P511,78,Male,105,172,86,88,38.3,Fever,Heart Attack,Severe
+P512,54,Female,64,172,84,92,38.3,Fatigue,Asthma Attack,Moderate
+P513,54,Female,148,140,91,95,36.8,Chest pain,Stroke,Moderate
+P514,26,Female,84,90,65,94,36.3,Shortness of breath,Stroke,Moderate
+P515,83,Male,111,125,117,99,37,Chest pain,Heart Attack,Severe
+P516,27,Male,72,127,106,85,39.3,Chest pain,Fever,Severe
+P517,84,Female,85,127,71,95,38.8,Cough,Stroke,Moderate
+P518,70,Male,78,107,72,98,37.4,Chest pain,Asthma Attack,Mild
+P519,44,Female,117,129,95,87,37.6,Chest pain,Heart Attack,Mild
+P520,64,Female,82,97,75,91,38.9,Shortness of breath,Heart Attack,Severe
+P521,48,Female,129,99,106,91,37.9,Cough,Pneumonia,Mild
+P522,36,Female,123,161,93,93,38.6,Fever,Asthma Attack,Moderate
+P523,57,Male,102,131,76,95,38.4,Fatigue,Stroke,Severe
+P524,78,Female,97,124,111,96,38.2,Cough,Stroke,Moderate
+P525,71,Male,126,170,80,85,37.6,Chest pain,Stroke,Mild
+P526,87,Male,140,95,70,85,39,Fatigue,Fever,Moderate
+P527,82,Male,75,131,99,85,39.2,Fatigue,Stroke,Severe
+P528,59,Male,96,146,108,86,37.2,Dizziness,Fever,Moderate
+P529,40,Male,116,157,117,90,37.6,Fatigue,Stroke,Moderate
+P530,23,Male,69,174,82,88,39.3,Fever,Fever,Mild
+P531,22,Female,104,113,63,96,37.7,Chest pain,Stroke,Severe
+P532,33,Female,100,137,118,88,37.6,Chest pain,Asthma Attack,Moderate
+P533,38,Female,98,160,116,87,39.9,Chest pain,Asthma Attack,Moderate
+P534,2,Female,130,112,85,88,37,Shortness of breath,Stroke,Moderate
+P535,85,Female,124,177,84,89,38.6,Chest pain,Pneumonia,Severe
+P536,49,Male,140,121,72,95,37.3,Fatigue,Stroke,Severe
+P537,60,Male,127,179,114,85,38.3,Cough,Asthma Attack,Moderate
+P538,15,Female,133,146,77,91,37.6,Shortness of breath,Fever,Severe
+P539,66,Male,87,132,103,89,39.4,Dizziness,Heart Attack,Severe
+P540,83,Female,75,103,61,97,36.5,Fatigue,Fever,Mild
+P541,73,Male,85,176,115,88,38.5,Shortness of breath,Asthma Attack,Mild
+P542,4,Male,94,177,100,98,37.9,Cough,Stroke,Moderate
+P543,88,Female,144,178,85,95,39.9,Shortness of breath,Heart Attack,Severe
+P544,88,Male,110,93,119,87,36.8,Fatigue,Heart Attack,Severe
+P545,55,Male,101,107,93,92,39.5,Shortness of breath,Pneumonia,Mild
+P546,86,Male,114,151,119,98,38.2,Chest pain,Fever,Severe
+P547,33,Male,115,91,86,95,39.5,Shortness of breath,Asthma Attack,Mild
+P548,22,Male,119,131,110,93,38.6,Shortness of breath,Stroke,Moderate
+P549,17,Female,97,129,102,98,38.4,Shortness of breath,Fever,Mild
+P550,21,Female,111,119,92,85,39.3,Cough,Heart Attack,Severe
+P551,84,Male,118,164,100,94,37.3,Shortness of breath,Heart Attack,Moderate
+P552,41,Male,68,132,90,92,39.2,Chest pain,Pneumonia,Mild
+P553,21,Female,61,125,115,94,37.9,Chest pain,Stroke,Moderate
+P554,80,Female,70,124,114,88,37.6,Shortness of breath,Heart Attack,Moderate
+P555,18,Male,63,104,83,88,37.7,Fatigue,Pneumonia,Severe
+P556,67,Male,117,170,76,91,37.8,Fever,Heart Attack,Moderate
+P557,48,Female,125,122,71,96,38.4,Fever,Heart Attack,Severe
+P558,21,Female,77,132,78,91,37.7,Fatigue,Heart Attack,Severe
+P559,68,Male,112,148,111,92,38.7,Fatigue,Fever,Mild
+P560,66,Male,120,161,74,92,39.8,Dizziness,Heart Attack,Severe
+P561,81,Male,87,155,118,99,38.1,Dizziness,Asthma Attack,Moderate
+P562,78,Female,90,95,111,92,37.4,Fatigue,Stroke,Moderate
+P563,33,Male,61,131,104,96,38.1,Chest pain,Stroke,Moderate
+P564,71,Male,61,135,113,99,37.1,Fatigue,Fever,Severe
+P565,66,Female,105,138,86,90,36.3,Cough,Fever,Moderate
+P566,24,Male,87,112,71,91,39.4,Shortness of breath,Fever,Moderate
+P567,31,Male,96,92,105,95,36.5,Cough,Asthma Attack,Severe
+P568,47,Female,133,127,113,90,36.4,Fatigue,Asthma Attack,Moderate
+P569,70,Female,122,101,72,95,38.8,Chest pain,Stroke,Severe
+P570,16,Female,120,161,81,90,37.9,Shortness of breath,Stroke,Mild
+P571,9,Male,76,150,114,95,39.6,Fever,Stroke,Mild
+P572,41,Female,133,96,71,96,39.8,Dizziness,Fever,Moderate
+P573,8,Female,149,166,108,92,38.7,Fatigue,Pneumonia,Mild
+P574,62,Female,106,135,95,95,39.4,Fever,Heart Attack,Severe
+P575,48,Male,66,157,102,86,37.3,Shortness of breath,Heart Attack,Mild
+P576,9,Male,93,106,117,85,37.1,Fever,Fever,Moderate
+P577,3,Female,99,145,99,86,38.2,Shortness of breath,Asthma Attack,Moderate
+P578,85,Female,70,147,74,93,38,Fatigue,Asthma Attack,Severe
+P579,24,Female,72,116,95,92,36.7,Fatigue,Asthma Attack,Severe
+P580,55,Female,141,161,62,86,37.2,Fever,Stroke,Mild
+P581,50,Female,111,116,100,87,37.2,Dizziness,Fever,Severe
+P582,8,Female,104,134,83,94,36.5,Chest pain,Asthma Attack,Mild
+P583,88,Male,109,149,75,86,36,Chest pain,Asthma Attack,Moderate
+P584,37,Female,117,126,67,87,37.8,Chest pain,Asthma Attack,Severe
+P585,35,Female,104,111,87,99,36.1,Cough,Stroke,Moderate
+P586,6,Female,103,154,64,88,39.9,Cough,Heart Attack,Severe
+P587,60,Female,139,144,82,95,39,Fever,Asthma Attack,Mild
+P588,54,Male,67,165,107,91,38.8,Dizziness,Fever,Severe
+P589,15,Female,84,172,79,91,37.9,Shortness of breath,Stroke,Severe
+P590,53,Male,61,163,84,95,39,Dizziness,Asthma Attack,Severe
+P591,34,Male,104,174,93,93,38.4,Dizziness,Heart Attack,Moderate
+P592,9,Female,88,101,62,95,37,Dizziness,Heart Attack,Severe
+P593,28,Male,96,163,62,94,38.5,Cough,Heart Attack,Mild
+P594,22,Female,127,128,80,86,37.6,Fever,Stroke,Moderate
+P595,27,Male,63,169,66,89,37.2,Fever,Stroke,Mild
+P596,27,Female,127,90,83,88,40,Cough,Stroke,Moderate
+P597,59,Female,79,178,69,87,36,Chest pain,Stroke,Severe
+P598,71,Female,101,111,63,96,37.5,Fever,Stroke,Mild
+P599,48,Male,143,166,70,98,39.4,Chest pain,Asthma Attack,Severe
+P600,24,Female,128,147,69,96,39.9,Dizziness,Heart Attack,Moderate
+P601,8,Female,122,138,100,85,36.2,Chest pain,Stroke,Mild
+P602,63,Male,98,114,89,85,37.4,Shortness of breath,Fever,Moderate
+P603,21,Male,88,177,107,95,36.8,Cough,Stroke,Severe
+P604,50,Male,84,179,90,97,39.9,Cough,Fever,Severe
+P605,54,Male,91,98,108,93,36.9,Cough,Pneumonia,Severe
+P606,78,Male,69,144,75,95,39.7,Fatigue,Pneumonia,Moderate
+P607,85,Female,96,133,119,88,38.3,Fever,Heart Attack,Severe
+P608,23,Male,95,168,76,91,38.2,Shortness of breath,Heart Attack,Moderate
+P609,33,Male,98,153,68,96,38.3,Fever,Fever,Moderate
+P610,90,Male,121,135,103,85,37.5,Cough,Pneumonia,Mild
+P611,88,Male,139,110,73,90,39.2,Fatigue,Stroke,Severe
+P612,43,Male,77,105,117,98,37.2,Dizziness,Heart Attack,Mild
+P613,33,Male,96,121,65,90,37.8,Dizziness,Heart Attack,Mild
+P614,1,Female,85,158,83,98,36.6,Chest pain,Pneumonia,Severe
+P615,65,Male,87,127,91,87,38,Fatigue,Heart Attack,Mild
+P616,28,Male,135,151,82,94,38.9,Cough,Stroke,Severe
+P617,48,Male,144,90,78,96,38.5,Fever,Asthma Attack,Moderate
+P618,65,Male,98,175,97,91,37.4,Fever,Pneumonia,Moderate
+P619,78,Male,85,117,84,91,38.8,Dizziness,Pneumonia,Mild
+P620,36,Male,129,149,96,85,36.7,Cough,Pneumonia,Moderate
+P621,69,Male,116,164,111,85,37.6,Dizziness,Pneumonia,Severe
+P622,37,Male,142,106,78,87,39.3,Shortness of breath,Pneumonia,Moderate
+P623,9,Male,108,143,80,95,37.9,Cough,Fever,Severe
+P624,12,Female,116,137,75,94,37.2,Shortness of breath,Asthma Attack,Severe
+P625,77,Male,73,115,69,96,37.3,Chest pain,Asthma Attack,Mild
+P626,30,Male,60,177,109,87,39.5,Chest pain,Asthma Attack,Severe
+P627,80,Male,99,112,76,89,36.2,Fatigue,Heart Attack,Moderate
+P628,49,Female,146,102,113,91,36.9,Fatigue,Asthma Attack,Severe
+P629,80,Male,126,157,113,96,39,Fatigue,Asthma Attack,Mild
+P630,60,Male,100,157,114,99,36,Fever,Heart Attack,Severe
+P631,14,Female,71,133,114,98,37.6,Chest pain,Stroke,Mild
+P632,32,Male,126,97,86,88,38.8,Chest pain,Asthma Attack,Mild
+P633,51,Female,63,179,72,86,36.3,Dizziness,Heart Attack,Mild
+P634,58,Male,140,175,117,96,39,Cough,Asthma Attack,Mild
+P635,82,Female,141,134,87,99,37.4,Dizziness,Pneumonia,Moderate
+P636,11,Male,90,103,99,95,36.6,Fatigue,Pneumonia,Severe
+P637,49,Female,99,127,94,92,37.4,Fatigue,Heart Attack,Severe
+P638,51,Female,148,151,83,89,39.5,Dizziness,Pneumonia,Mild
+P639,31,Male,86,149,112,98,36.2,Fever,Stroke,Severe
+P640,60,Female,146,147,60,86,38,Fatigue,Fever,Severe
+P641,67,Female,148,137,88,93,40,Dizziness,Asthma Attack,Severe
+P642,24,Female,117,97,102,87,36.4,Fatigue,Stroke,Severe
+P643,74,Female,112,154,94,90,39.8,Fatigue,Fever,Severe
+P644,51,Male,76,125,115,99,39.8,Cough,Pneumonia,Severe
+P645,67,Male,83,169,71,93,39.1,Fatigue,Heart Attack,Severe
+P646,8,Female,132,148,60,97,36.9,Shortness of breath,Fever,Moderate
+P647,81,Female,102,174,115,86,36.7,Fatigue,Stroke,Severe
+P648,25,Female,120,125,102,95,37.4,Fatigue,Asthma Attack,Moderate
+P649,65,Female,64,179,80,91,39.7,Chest pain,Fever,Moderate
+P650,57,Female,134,114,81,87,36.7,Fatigue,Fever,Severe
+P651,46,Male,130,174,88,86,37.6,Cough,Fever,Severe
+P652,11,Male,105,126,84,85,38.7,Fatigue,Asthma Attack,Severe
+P653,31,Male,136,99,105,96,36.2,Cough,Pneumonia,Moderate
+P654,61,Female,63,148,112,86,37,Fever,Heart Attack,Severe
+P655,2,Male,92,145,78,94,36.7,Fatigue,Fever,Severe
+P656,10,Female,89,172,72,94,38.8,Cough,Stroke,Severe
+P657,17,Male,143,118,85,99,37.4,Chest pain,Pneumonia,Severe
+P658,56,Female,136,135,71,98,39.7,Dizziness,Heart Attack,Severe
+P659,80,Male,66,109,89,85,36.6,Fatigue,Asthma Attack,Mild
+P660,62,Female,60,165,116,89,38.5,Fatigue,Fever,Moderate
+P661,25,Female,126,108,66,94,37.3,Fatigue,Pneumonia,Mild
+P662,52,Female,116,117,116,85,36.7,Cough,Stroke,Moderate
+P663,4,Female,105,134,105,88,37.7,Fatigue,Asthma Attack,Moderate
+P664,66,Female,82,123,70,90,39.3,Chest pain,Heart Attack,Moderate
+P665,19,Female,62,100,73,87,38.6,Chest pain,Pneumonia,Moderate
+P666,18,Female,136,141,116,92,38.5,Shortness of breath,Pneumonia,Moderate
+P667,32,Male,129,108,116,92,39.9,Fatigue,Pneumonia,Severe
+P668,72,Female,85,140,119,95,36.3,Shortness of breath,Heart Attack,Moderate
+P669,76,Male,115,100,74,95,36.7,Shortness of breath,Stroke,Moderate
+P670,23,Male,66,140,73,90,36.1,Fever,Pneumonia,Mild
+P671,23,Male,94,152,73,89,37.6,Chest pain,Asthma Attack,Mild
+P672,7,Female,108,179,100,91,38.3,Fever,Asthma Attack,Moderate
+P673,27,Female,95,171,73,87,38.1,Chest pain,Heart Attack,Severe
+P674,27,Female,97,140,90,96,38,Chest pain,Stroke,Mild
+P675,87,Female,62,116,84,96,39.5,Chest pain,Pneumonia,Mild
+P676,33,Female,75,103,81,88,36.4,Fatigue,Stroke,Mild
+P677,24,Male,110,174,61,99,39.8,Dizziness,Stroke,Moderate
+P678,78,Female,111,109,110,95,36.6,Dizziness,Asthma Attack,Moderate
+P679,35,Male,93,141,79,98,36.6,Fatigue,Pneumonia,Severe
+P680,64,Male,111,126,71,95,37.8,Dizziness,Heart Attack,Mild
+P681,40,Male,104,155,108,91,38.8,Dizziness,Heart Attack,Mild
+P682,82,Female,141,95,87,93,37.2,Dizziness,Pneumonia,Severe
+P683,42,Female,66,128,110,87,39.3,Fatigue,Pneumonia,Mild
+P684,43,Female,105,144,63,86,37.9,Fever,Stroke,Mild
+P685,84,Male,146,149,86,99,36.1,Fatigue,Asthma Attack,Mild
+P686,64,Male,147,127,107,92,37.1,Cough,Stroke,Mild
+P687,8,Female,118,116,116,94,39.2,Fatigue,Stroke,Mild
+P688,88,Female,91,134,65,88,36.6,Fever,Heart Attack,Severe
+P689,54,Female,100,170,93,87,36.1,Dizziness,Asthma Attack,Severe
+P690,33,Female,131,168,92,92,36,Dizziness,Heart Attack,Moderate
+P691,3,Female,84,95,71,88,37.6,Dizziness,Asthma Attack,Mild
+P692,1,Male,87,161,116,87,37.4,Fever,Heart Attack,Moderate
+P693,8,Male,110,92,111,89,38.1,Dizziness,Asthma Attack,Mild
+P694,62,Male,64,139,87,88,37.3,Shortness of breath,Asthma Attack,Mild
+P695,16,Male,102,129,101,95,37.3,Fever,Stroke,Mild
+P696,84,Female,134,141,117,87,36.4,Cough,Fever,Moderate
+P697,90,Male,116,150,108,92,36.9,Cough,Heart Attack,Severe
+P698,27,Female,107,127,96,88,38.2,Chest pain,Pneumonia,Moderate
+P699,45,Female,109,158,90,86,40,Fever,Heart Attack,Moderate
+P700,40,Female,132,101,96,87,37,Shortness of breath,Asthma Attack,Moderate
+P701,51,Female,125,114,90,89,39.1,Fever,Heart Attack,Mild
+P702,17,Female,142,116,88,92,39.4,Chest pain,Asthma Attack,Moderate
+P703,45,Female,81,93,105,99,39.1,Fatigue,Pneumonia,Severe
+P704,71,Male,143,172,80,98,39.6,Fever,Fever,Severe
+P705,32,Male,83,98,106,92,39.2,Chest pain,Stroke,Severe
+P706,62,Female,98,106,68,94,37.1,Dizziness,Fever,Mild
+P707,39,Female,125,153,84,96,36.7,Shortness of breath,Pneumonia,Moderate
+P708,55,Male,140,151,114,92,38.5,Dizziness,Fever,Moderate
+P709,31,Female,95,149,75,92,38.5,Fatigue,Stroke,Severe
+P710,73,Male,120,94,62,93,39,Cough,Pneumonia,Moderate
+P711,33,Female,63,125,99,93,39.8,Dizziness,Asthma Attack,Mild
+P712,67,Female,69,139,112,94,38.3,Cough,Heart Attack,Moderate
+P713,6,Female,109,93,82,92,39.4,Fever,Asthma Attack,Severe
+P714,61,Male,133,91,98,89,37.9,Cough,Pneumonia,Moderate
+P715,77,Female,143,162,83,85,37.4,Cough,Asthma Attack,Severe
+P716,90,Female,121,99,114,95,37.2,Fatigue,Asthma Attack,Severe
+P717,20,Male,93,127,104,94,36.6,Shortness of breath,Fever,Severe
+P718,77,Male,103,104,67,88,36.7,Fatigue,Heart Attack,Mild
+P719,29,Female,63,132,116,96,39.8,Fatigue,Asthma Attack,Severe
+P720,87,Female,115,130,75,90,36.3,Dizziness,Stroke,Mild
+P721,37,Female,138,108,97,99,39.7,Fatigue,Stroke,Mild
+P722,51,Female,88,148,90,91,37.9,Shortness of breath,Asthma Attack,Severe
+P723,32,Male,90,110,104,95,37.2,Dizziness,Heart Attack,Mild
+P724,36,Female,138,102,75,96,39.1,Chest pain,Fever,Moderate
+P725,32,Male,79,133,97,98,38.5,Shortness of breath,Stroke,Severe
+P726,13,Male,70,97,93,91,36.3,Fatigue,Asthma Attack,Mild
+P727,73,Male,75,158,89,89,40,Chest pain,Stroke,Moderate
+P728,38,Male,114,137,96,87,36.6,Shortness of breath,Pneumonia,Moderate
+P729,18,Female,91,158,95,88,39.6,Fever,Heart Attack,Moderate
+P730,54,Male,60,108,91,99,38.9,Chest pain,Stroke,Moderate
+P731,87,Female,110,117,65,87,39.2,Dizziness,Heart Attack,Severe
+P732,36,Female,81,158,104,90,37.8,Chest pain,Stroke,Mild
+P733,52,Female,95,134,82,98,37.1,Dizziness,Heart Attack,Severe
+P734,27,Female,94,153,92,98,38.5,Fatigue,Fever,Severe
+P735,78,Female,136,92,61,89,37.8,Shortness of breath,Asthma Attack,Mild
+P736,84,Female,96,134,72,86,36.6,Dizziness,Asthma Attack,Moderate
+P737,84,Male,83,92,110,87,38.5,Fatigue,Stroke,Severe
+P738,62,Male,95,147,114,91,36.7,Shortness of breath,Pneumonia,Moderate
+P739,84,Male,139,105,91,99,39.3,Chest pain,Fever,Severe
+P740,1,Male,88,173,65,92,40,Fever,Pneumonia,Moderate
+P741,86,Female,132,157,67,93,37.3,Cough,Stroke,Mild
+P742,62,Male,122,170,109,90,39.9,Fever,Heart Attack,Severe
+P743,22,Female,110,150,111,90,38.8,Cough,Pneumonia,Mild
+P744,86,Female,122,115,95,88,38.2,Chest pain,Fever,Severe
+P745,28,Male,98,90,95,92,36.1,Fatigue,Stroke,Severe
+P746,78,Female,120,122,115,91,36.5,Fever,Heart Attack,Mild
+P747,55,Female,129,176,77,87,39.8,Dizziness,Pneumonia,Severe
+P748,64,Male,70,168,93,99,38.3,Shortness of breath,Stroke,Moderate
+P749,63,Female,110,145,94,93,39.9,Cough,Pneumonia,Severe
+P750,39,Female,91,117,60,87,37.5,Dizziness,Heart Attack,Moderate
+P751,1,Female,101,176,87,85,39.9,Cough,Heart Attack,Mild
+P752,70,Female,78,125,86,85,39.5,Fatigue,Pneumonia,Severe
+P753,50,Female,84,146,82,89,36.6,Fever,Pneumonia,Mild
+P754,1,Male,143,147,61,95,39.4,Dizziness,Fever,Moderate
+P755,73,Male,144,146,97,91,37.7,Dizziness,Asthma Attack,Moderate
+P756,8,Male,110,148,103,94,38.7,Chest pain,Pneumonia,Moderate
+P757,71,Female,76,116,109,97,39.7,Dizziness,Heart Attack,Moderate
+P758,18,Female,74,157,109,99,36.8,Shortness of breath,Pneumonia,Mild
+P759,60,Female,65,112,114,95,39.9,Cough,Heart Attack,Moderate
+P760,54,Female,77,116,107,86,39.6,Shortness of breath,Stroke,Moderate
+P761,80,Female,96,147,110,93,39.6,Cough,Asthma Attack,Mild
+P762,11,Female,119,97,102,90,37.4,Chest pain,Stroke,Severe
+P763,21,Male,147,135,91,91,37.7,Dizziness,Fever,Moderate
+P764,57,Female,108,163,118,93,38.3,Shortness of breath,Asthma Attack,Severe
+P765,61,Male,146,165,60,86,37.9,Fatigue,Pneumonia,Moderate
+P766,89,Male,120,143,90,96,37.7,Dizziness,Fever,Mild
+P767,59,Male,137,103,115,91,38.1,Dizziness,Stroke,Moderate
+P768,18,Female,140,161,94,92,38.7,Dizziness,Asthma Attack,Mild
+P769,45,Male,86,150,95,85,39.4,Fever,Stroke,Severe
+P770,4,Female,108,140,75,86,38.1,Fever,Stroke,Mild
+P771,3,Male,79,176,102,92,36,Cough,Stroke,Moderate
+P772,25,Male,92,151,69,92,37.8,Cough,Stroke,Mild
+P773,79,Male,79,137,80,95,39.5,Fatigue,Fever,Severe
+P774,37,Female,73,154,77,88,39.7,Dizziness,Fever,Mild
+P775,85,Male,124,103,75,98,39.3,Cough,Fever,Mild
+P776,71,Male,98,151,114,99,37.8,Fatigue,Heart Attack,Moderate
+P777,38,Female,84,134,118,92,36.1,Cough,Stroke,Mild
+P778,59,Female,109,157,65,98,37.9,Shortness of breath,Fever,Moderate
+P779,34,Male,102,123,113,93,37.1,Fatigue,Fever,Severe
+P780,46,Male,105,99,63,91,38,Shortness of breath,Pneumonia,Mild
+P017,68,Female,74,117,87,91,39.5,Fatigue,Heart Attack,Moderate
+P018,17,Male,149,101,119,97,39.3,Shortness of breath,Fever,Severe
+P019,1,Female,112,179,95,92,36.6,Dizziness,Asthma Attack,Severe
+P020,10,Male,127,94,71,91,36.7,Chest pain,Stroke,Severe
+P021,46,Female,100,127,88,87,36.2,Dizziness,Heart Attack,Severe
+P022,71,Male,73,122,60,98,39.2,Fever,Heart Attack,Mild
+P023,5,Female,95,102,100,97,39.3,Dizziness,Fever,Moderate
+P024,21,Male,110,160,119,99,37.3,Chest pain,Fever,Mild
+P025,43,Male,124,172,94,90,38.2,Cough,Pneumonia,Severe
+P026,67,Female,105,119,103,85,38.8,Dizziness,Stroke,Severe
+P027,53,Female,82,179,65,96,40,Fatigue,Asthma Attack,Moderate
+P028,10,Male,93,178,67,90,37.8,Fever,Stroke,Moderate
+P029,29,Male,74,141,109,86,38.3,Cough,Heart Attack,Severe
+P030,82,Female,141,171,93,92,39.6,Dizziness,Stroke,Severe
+P031,72,Female,77,139,103,86,38.6,Shortness of breath,Fever,Moderate
+P032,53,Female,133,142,117,88,39.1,Chest pain,Fever,Severe
+P033,42,Female,94,98,84,91,36.3,Chest pain,Heart Attack,Severe
+P034,71,Female,120,158,67,93,36.9,Shortness of breath,Heart Attack,Severe
+P035,65,Female,127,101,85,96,39.3,Dizziness,Heart Attack,Severe
+P036,83,Male,83,96,115,97,39,Fatigue,Pneumonia,Severe
+P037,3,Male,63,147,104,85,36.5,Cough,Heart Attack,Mild
+P038,39,Male,89,121,77,96,39.3,Dizziness,Heart Attack,Severe
+P039,54,Male,110,179,88,89,37,Shortness of breath,Asthma Attack,Severe
+P040,35,Female,144,160,80,89,38,Cough,Heart Attack,Severe
+P041,63,Male,86,166,61,97,37.2,Fatigue,Heart Attack,Mild
+P042,1,Male,110,93,76,99,39.3,Fever,Fever,Moderate
+P043,25,Male,60,135,107,86,37.2,Fever,Stroke,Moderate
+P044,6,Male,130,122,68,87,36.2,Fatigue,Fever,Moderate
+P045,77,Male,89,170,93,85,36.4,Fatigue,Fever,Mild
+P046,87,Female,65,125,109,91,39.8,Chest pain,Pneumonia,Mild
+P047,80,Male,108,134,92,87,36,Chest pain,Fever,Moderate
+P048,66,Female,123,117,110,92,36.8,Shortness of breath,Stroke,Severe
+P049,25,Female,77,131,70,95,37.5,Fever,Stroke,Mild
+P050,17,Male,63,97,68,85,38.8,Chest pain,Heart Attack,Severe
+P051,43,Female,80,158,84,91,36.1,Cough,Asthma Attack,Mild
+P052,55,Male,126,158,110,90,39.3,Shortness of breath,Stroke,Moderate
+P053,88,Female,102,144,105,89,37.7,Fatigue,Fever,Mild
+P054,70,Female,104,134,111,95,39.3,Chest pain,Asthma Attack,Mild
+P055,35,Female,90,179,103,86,37.3,Chest pain,Stroke,Severe
+P056,78,Male,142,153,78,94,39.6,Dizziness,Fever,Severe
+P057,81,Male,87,120,109,91,37,Fatigue,Pneumonia,Severe
+P058,83,Male,140,98,71,89,37.3,Fever,Stroke,Mild
+P059,72,Female,60,146,102,94,39.3,Fever,Asthma Attack,Moderate
+P060,90,Female,68,122,77,99,39.6,Shortness of breath,Heart Attack,Severe
+P061,57,Female,110,179,79,85,36,Fatigue,Asthma Attack,Moderate
+P062,58,Female,136,155,112,95,37.2,Fatigue,Stroke,Mild
+P063,40,Female,129,163,99,96,36.7,Fever,Fever,Severe
+P064,49,Male,65,111,62,88,38.7,Fever,Pneumonia,Mild
+P065,61,Male,91,122,108,94,37.8,Chest pain,Pneumonia,Mild
+P066,55,Female,76,138,113,91,38.3,Fever,Heart Attack,Mild
+P067,53,Female,108,151,96,93,37.6,Fever,Pneumonia,Severe
+P068,45,Male,123,161,81,97,36.1,Dizziness,Asthma Attack,Moderate
+P069,3,Male,138,129,103,97,38.8,Cough,Stroke,Severe
+P070,50,Male,103,90,115,96,37,Fever,Heart Attack,Moderate
+P071,59,Female,134,121,111,96,39,Fever,Pneumonia,Moderate
+P072,17,Female,137,131,101,90,36.8,Fever,Asthma Attack,Severe
+P073,44,Male,73,119,97,89,36.6,Shortness of breath,Asthma Attack,Mild
+P074,47,Female,134,110,112,98,39.9,Shortness of breath,Fever,Moderate
+P075,56,Female,94,153,64,87,37.1,Dizziness,Stroke,Moderate
+P076,65,Female,73,165,94,86,39.2,Shortness of breath,Asthma Attack,Severe
+P077,17,Female,60,138,75,85,36.8,Shortness of breath,Pneumonia,Mild
+P078,89,Male,143,111,82,96,39.6,Fever,Heart Attack,Moderate
+P079,66,Male,104,102,111,87,37.9,Shortness of breath,Fever,Moderate
+P080,48,Female,75,130,116,95,36.8,Fatigue,Pneumonia,Mild
+P081,27,Female,67,92,85,98,39.7,Shortness of breath,Heart Attack,Moderate
+P082,56,Male,128,92,111,90,39,Cough,Heart Attack,Moderate
+P083,86,Female,120,151,60,98,37.6,Fever,Heart Attack,Mild
+P084,34,Male,73,178,83,95,36.3,Chest pain,Heart Attack,Severe
+P085,30,Female,141,154,87,88,38.1,Fever,Stroke,Moderate
+P086,19,Male,142,100,67,90,37.4,Dizziness,Stroke,Mild
+P087,68,Female,103,133,77,86,36.9,Fever,Pneumonia,Moderate
+P088,89,Female,127,177,97,87,39.2,Dizziness,Heart Attack,Severe
+P089,89,Male,88,104,101,99,39.5,Shortness of breath,Stroke,Mild
+P090,57,Male,147,149,99,87,36.3,Shortness of breath,Stroke,Severe
+P091,78,Male,138,150,92,96,39.2,Shortness of breath,Heart Attack,Moderate
+P092,49,Male,111,148,84,88,38.5,Chest pain,Fever,Moderate
+P093,70,Male,64,118,95,86,36.5,Chest pain,Fever,Moderate
+P094,21,Female,97,118,102,99,37.1,Shortness of breath,Heart Attack,Moderate
+P095,71,Female,94,177,75,93,37,Fever,Pneumonia,Moderate
+P096,5,Male,62,137,78,89,36.5,Fatigue,Stroke,Moderate
+P097,12,Female,140,157,108,90,39.9,Shortness of breath,Asthma Attack,Severe
+P098,58,Female,74,163,72,93,39.6,Chest pain,Pneumonia,Severe
+P099,35,Female,130,121,107,98,39.2,Shortness of breath,Stroke,Mild
+P100,73,Male,141,103,94,86,36.6,Dizziness,Asthma Attack,Severe
+P101,86,Female,76,91,93,95,38.6,Cough,Stroke,Severe
+P102,55,Male,75,130,116,88,36.2,Dizziness,Asthma Attack,Moderate
+P103,16,Female,116,129,117,89,36.5,Dizziness,Pneumonia,Severe
+P104,4,Male,74,168,117,92,38.6,Chest pain,Stroke,Severe
+P105,46,Male,69,178,94,87,38.4,Fever,Asthma Attack,Moderate
+P106,32,Female,101,155,117,86,38.1,Fatigue,Heart Attack,Moderate
+P107,60,Male,68,129,74,89,39,Dizziness,Stroke,Moderate
+P108,58,Female,76,169,84,98,36.1,Shortness of breath,Asthma Attack,Severe
+P109,84,Male,115,115,63,85,37.4,Shortness of breath,Asthma Attack,Severe
+P749,63,Female,110,145,94,93,39.9,Cough,Pneumonia,Severe
+P750,39,Female,91,117,60,87,37.5,Dizziness,Heart Attack,Moderate
+P751,1,Female,101,176,87,85,39.9,Cough,Heart Attack,Mild
+P752,70,Female,78,125,86,85,39.5,Fatigue,Pneumonia,Severe
+P753,50,Female,84,146,82,89,36.6,Fever,Pneumonia,Mild
+P754,1,Male,143,147,61,95,39.4,Dizziness,Fever,Moderate
+P755,73,Male,144,146,97,91,37.7,Dizziness,Asthma Attack,Moderate
+P756,8,Male,110,148,103,94,38.7,Chest pain,Pneumonia,Moderate
+P757,71,Female,76,116,109,97,39.7,Dizziness,Heart Attack,Moderate
+P758,18,Female,74,157,109,99,36.8,Shortness of breath,Pneumonia,Mild
+P759,60,Female,65,112,114,95,39.9,Cough,Heart Attack,Moderate
+P760,54,Female,77,116,107,86,39.6,Shortness of breath,Stroke,Moderate
+P761,80,Female,96,147,110,93,39.6,Cough,Asthma Attack,Mild
+P762,11,Female,119,97,102,90,37.4,Chest pain,Stroke,Severe
+P763,21,Male,147,135,91,91,37.7,Dizziness,Fever,Moderate
+P764,57,Female,108,163,118,93,38.3,Shortness of breath,Asthma Attack,Severe
+P765,61,Male,146,165,60,86,37.9,Fatigue,Pneumonia,Moderate
+P766,89,Male,120,143,90,96,37.7,Dizziness,Fever,Mild
+P767,59,Male,137,103,115,91,38.1,Dizziness,Stroke,Moderate
+P768,18,Female,140,161,94,92,38.7,Dizziness,Asthma Attack,Mild
+P769,45,Male,86,150,95,85,39.4,Fever,Stroke,Severe
+P770,4,Female,108,140,75,86,38.1,Fever,Stroke,Mild
+P771,3,Male,79,176,102,92,36,Cough,Stroke,Moderate
+P772,25,Male,92,151,69,92,37.8,Cough,Stroke,Mild
+P773,79,Male,79,137,80,95,39.5,Fatigue,Fever,Severe
+P218,86,Male,148,144,77,97,38.9,Chest pain,Stroke,Severe
+P219,63,Female,88,118,119,94,36.4,Chest pain,Fever,Severe
+P220,42,Female,104,177,103,86,38,Shortness of breath,Heart Attack,Moderate
+P221,70,Female,80,128,69,87,38.6,Fever,Stroke,Moderate
+P222,84,Male,75,116,72,88,39.1,Fatigue,Asthma Attack,Moderate
+P223,52,Female,141,170,77,98,39.1,Shortness of breath,Heart Attack,Moderate
+P224,38,Male,142,147,66,93,37.8,Shortness of breath,Heart Attack,Moderate
+P225,71,Male,93,109,90,90,39.1,Dizziness,Heart Attack,Severe
+P226,5,Female,86,164,67,95,39.1,Chest pain,Fever,Mild
+P227,74,Male,101,101,83,87,36.9,Chest pain,Asthma Attack,Severe
+P228,69,Male,97,157,83,85,37.8,Chest pain,Fever,Moderate
+P229,40,Female,149,106,64,88,36.1,Chest pain,Fever,Mild
+P230,27,Female,124,117,77,99,36.4,Fatigue,Stroke,Moderate
+P231,8,Female,123,154,78,93,36.2,Chest pain,Stroke,Moderate
+P232,8,Male,87,127,106,87,37.3,Dizziness,Heart Attack,Moderate
+P233,13,Male,144,172,97,87,36.9,Cough,Stroke,Severe
+P234,71,Male,104,118,67,85,38.5,Cough,Stroke,Moderate
+P235,77,Male,84,96,96,90,39.8,Dizziness,Heart Attack,Severe
+P236,57,Male,109,150,113,88,39.9,Fatigue,Pneumonia,Moderate
+P237,32,Male,132,137,85,86,36.6,Cough,Asthma Attack,Mild
+P238,62,Female,119,136,79,89,38.7,Fever,Asthma Attack,Moderate
+P239,24,Female,101,130,101,90,36.3,Shortness of breath,Heart Attack,Moderate
+P240,47,Male,137,108,91,94,39.7,Shortness of breath,Pneumonia,Mild
+P241,47,Female,119,155,64,89,38.4,Dizziness,Stroke,Severe
+P242,12,Male,125,164,94,97,36.8,Cough,Pneumonia,Moderate
+P243,54,Female,107,174,60,97,39.3,Cough,Pneumonia,Mild
+P244,60,Male,140,115,107,94,38.9,Cough,Heart Attack,Severe
+P245,88,Male,134,125,72,88,38,Chest pain,Fever,Moderate
+P246,2,Female,91,103,68,93,36.1,Fever,Asthma Attack,Mild
+P247,4,Female,119,138,65,93,37,Chest pain,Stroke,Moderate
+P248,42,Male,117,153,102,87,36.7,Cough,Fever,Moderate
+P249,77,Female,146,156,96,98,39.8,Fever,Stroke,Moderate
+P250,40,Female,97,157,103,94,39.1,Fatigue,Stroke,Severe
+P251,68,Male,119,166,111,95,37.2,Dizziness,Heart Attack,Severe
+P252,12,Male,94,156,90,88,36.4,Fever,Fever,Severe
+P253,79,Female,106,156,106,95,39.8,Shortness of breath,Heart Attack,Mild
+P254,16,Male,72,159,110,99,38.6,Fever,Fever,Mild
+P255,89,Female,133,173,95,98,39.1,Fatigue,Fever,Moderate
+P256,51,Female,136,155,78,89,38.5,Fever,Heart Attack,Mild
+P257,52,Female,133,128,81,91,38.2,Fever,Heart Attack,Severe
+P258,35,Female,135,156,90,98,38.8,Chest pain,Asthma Attack,Severe
+P259,82,Female,132,178,115,92,38.2,Cough,Fever,Mild
+P260,26,Female,133,115,73,93,37.8,Shortness of breath,Fever,Mild
+P261,48,Male,128,124,77,96,39.6,Fatigue,Heart Attack,Mild
+P262,40,Male,85,130,111,93,39.4,Shortness of breath,Pneumonia,Severe
+P263,84,Male,110,99,63,97,39.5,Cough,Stroke,Mild
+P264,20,Male,120,105,96,90,37.1,Cough,Pneumonia,Severe
+P265,22,Male,119,129,78,92,39.3,Chest pain,Pneumonia,Mild
+P266,88,Male,75,129,94,97,39.5,Chest pain,Heart Attack,Mild
+P267,88,Male,73,159,115,93,37.3,Chest pain,Pneumonia,Severe
+P268,21,Male,121,117,106,95,37,Fatigue,Fever,Mild
+P269,57,Male,100,116,75,85,37.1,Shortness of breath,Asthma Attack,Moderate
+P270,48,Male,82,133,95,91,38.5,Fever,Pneumonia,Severe
+P271,90,Female,96,177,114,94,37.1,Chest pain,Heart Attack,Mild
+P272,41,Male,130,135,65,88,39.5,Shortness of breath,Asthma Attack,Moderate
+P273,2,Female,83,102,89,87,38.3,Chest pain,Fever,Mild
+P274,7,Female,144,164,79,93,38.1,Shortness of breath,Asthma Attack,Moderate
+P275,86,Male,90,127,118,87,38.2,Fever,Heart Attack,Mild
+P276,65,Female,82,100,68,88,37,Fatigue,Pneumonia,Mild
+P277,44,Male,134,151,79,91,38.9,Dizziness,Pneumonia,Severe
+P278,7,Female,147,106,94,90,36.9,Cough,Heart Attack,Severe
+P279,17,Female,113,141,104,93,37.7,Fever,Asthma Attack,Moderate
+P280,13,Female,99,127,100,95,37,Fever,Stroke,Severe
+P281,21,Female,144,104,116,98,38.7,Dizziness,Asthma Attack,Mild
+P282,11,Male,70,168,61,93,36.8,Shortness of breath,Fever,Mild
+P283,44,Male,112,124,62,85,39,Dizziness,Asthma Attack,Severe
+P284,56,Male,107,165,114,91,39.3,Cough,Stroke,Moderate
+P285,7,Female,62,173,118,86,37.1,Fatigue,Pneumonia,Mild
+P286,86,Male,72,110,103,97,36.9,Fatigue,Heart Attack,Severe
+P287,20,Male,77,178,87,89,39.4,Fever,Fever,Mild
+P288,36,Female,60,111,117,99,38,Cough,Fever,Moderate
+P289,24,Female,69,136,105,98,37.6,Chest pain,Asthma Attack,Moderate
+P290,20,Male,91,103,98,96,38.7,Dizziness,Asthma Attack,Mild
+P291,72,Female,117,125,82,95,39.1,Dizziness,Fever,Moderate
+P292,11,Female,126,109,60,90,37.7,Fever,Stroke,Mild
+P293,8,Male,67,103,108,96,37,Shortness of breath,Asthma Attack,Severe
+P294,72,Male,91,157,82,99,36.1,Cough,Pneumonia,Severe
+P295,4,Female,97,178,118,85,39.6,Shortness of breath,Fever,Moderate
+P296,25,Female,85,97,97,94,39,Chest pain,Fever,Severe
+P297,9,Male,146,159,106,85,39.1,Fever,Asthma Attack,Moderate
+P298,89,Female,71,169,77,91,40,Chest pain,Stroke,Moderate
+P299,54,Female,147,99,113,86,38,Shortness of breath,Heart Attack,Moderate
+P300,5,Male,122,90,77,94,38.5,Cough,Heart Attack,Severe
+P301,14,Female,108,167,92,96,36.4,Fatigue,Asthma Attack,Severe
+P302,80,Male,128,139,60,98,37,Fever,Stroke,Moderate
+P303,3,Male,85,125,72,91,36.9,Cough,Pneumonia,Severe
+P304,71,Female,80,163,87,86,39,Fatigue,Asthma Attack,Mild
+P305,40,Male,96,123,114,90,37.4,Dizziness,Heart Attack,Mild
+P306,10,Female,147,106,63,88,39.8,Chest pain,Heart Attack,Mild
+P307,12,Male,119,150,96,87,36.9,Shortness of breath,Heart Attack,Severe
+P308,28,Male,99,130,109,97,36.6,Shortness of breath,Fever,Moderate
+P309,23,Female,148,93,79,95,36.4,Dizziness,Pneumonia,Moderate
+P310,37,Male,78,90,83,90,39.4,Cough,Heart Attack,Severe
+P311,52,Male,145,111,69,97,38.7,Fatigue,Heart Attack,Moderate
+P312,32,Male,83,128,95,97,39.1,Cough,Heart Attack,Severe
+P313,76,Male,143,175,82,97,36.7,Fever,Stroke,Moderate
+P314,72,Male,120,121,79,94,37.9,Shortness of breath,Fever,Moderate
+P315,18,Female,102,142,73,96,37.8,Shortness of breath,Heart Attack,Mild
+P316,90,Female,131,114,77,94,39.9,Fatigue,Fever,Mild
+P317,61,Female,145,97,76,97,38.4,Fatigue,Stroke,Mild
+P318,77,Female,74,167,88,91,37.6,Fever,Pneumonia,Mild
+P319,17,Female,120,104,95,85,36.6,Dizziness,Asthma Attack,Mild
+P320,58,Male,87,103,70,99,38.2,Dizziness,Fever,Severe
+P321,31,Female,62,124,68,92,38,Fatigue,Asthma Attack,Moderate
+P322,90,Female,92,132,100,90,37,Fever,Fever,Severe
+P323,19,Female,114,128,105,96,37.8,Chest pain,Stroke,Severe
+P324,71,Female,89,145,96,96,39.7,Cough,Pneumonia,Severe
+P325,41,Male,114,94,115,93,36,Chest pain,Pneumonia,Mild
+P326,66,Male,69,145,106,93,36.9,Fever,Pneumonia,Mild
+P327,82,Male,112,128,109,94,37.2,Dizziness,Heart Attack,Severe
+P328,5,Male,120,109,98,92,37.4,Shortness of breath,Asthma Attack,Mild
+P329,90,Female,87,173,93,90,39.5,Dizziness,Stroke,Severe
+P330,48,Female,123,160,93,88,38.1,Dizziness,Stroke,Severe
+P331,58,Female,114,178,119,90,37.5,Cough,Pneumonia,Mild
+P332,41,Male,145,143,112,97,39.2,Fatigue,Pneumonia,Moderate
+P333,52,Female,71,130,98,95,38.5,Cough,Fever,Mild
+P334,18,Male,131,124,89,97,39.6,Fatigue,Fever,Severe
+P335,50,Male,148,92,106,93,37,Cough,Pneumonia,Mild
+P336,47,Male,120,142,87,92,37.5,Chest pain,Heart Attack,Moderate
+P337,83,Female,103,90,115,86,39.8,Chest pain,Stroke,Severe
+P338,29,Male,136,101,77,96,39.9,Dizziness,Asthma Attack,Severe
+P339,31,Male,138,156,103,98,39.1,Shortness of breath,Asthma Attack,Mild
+P340,7,Female,94,125,99,89,38.8,Shortness of breath,Asthma Attack,Moderate
+P341,59,Female,134,175,114,96,39,Fever,Asthma Attack,Moderate
+P342,58,Female,140,164,99,93,36.1,Dizziness,Heart Attack,Moderate
+P343,77,Female,97,116,75,87,36.4,Fatigue,Asthma Attack,Moderate
+P344,43,Female,121,175,112,99,39.1,Cough,Stroke,Mild
+P345,36,Male,67,133,90,97,37.3,Fatigue,Heart Attack,Moderate
+P346,83,Female,99,111,119,97,39.1,Dizziness,Pneumonia,Moderate
+P347,76,Male,130,129,115,94,39.2,Fatigue,Stroke,Severe
+P348,15,Male,99,141,79,86,38,Chest pain,Stroke,Moderate
+P349,56,Female,61,127,85,99,37.1,Fever,Stroke,Severe
+P350,50,Male,71,156,69,89,37.7,Fever,Fever,Mild
+P351,32,Female,72,153,78,98,38.8,Fatigue,Stroke,Mild
+P352,6,Female,77,137,98,96,39.2,Cough,Heart Attack,Mild
+P353,86,Male,140,159,100,91,36.7,Fever,Stroke,Moderate
+P354,16,Male,144,130,108,88,39,Fever,Asthma Attack,Severe
+P355,88,Male,136,152,114,90,36.9,Cough,Fever,Mild
+P356,54,Male,102,143,101,93,37.1,Dizziness,Fever,Moderate
+P357,3,Female,122,134,105,85,39.2,Dizziness,Asthma Attack,Moderate
+P358,63,Female,99,149,67,99,40,Fatigue,Heart Attack,Mild
+P359,12,Male,142,120,118,95,39.1,Chest pain,Pneumonia,Mild
+P360,89,Male,136,91,78,92,38.3,Chest pain,Fever,Mild
+P361,50,Female,133,175,115,92,39,Dizziness,Pneumonia,Mild
+P362,20,Male,76,107,103,96,37.5,Shortness of breath,Asthma Attack,Severe
+P363,80,Male,101,109,94,85,38.5,Cough,Stroke,Moderate
+P364,82,Female,66,132,70,89,40,Dizziness,Asthma Attack,Severe
+P365,25,Female,121,171,61,86,39.7,Fever,Heart Attack,Moderate
+P366,36,Male,92,174,102,95,39.6,Shortness of breath,Heart Attack,Moderate
+P367,13,Female,84,140,110,87,36.4,Fatigue,Heart Attack,Mild
+P368,37,Female,101,132,104,87,38.1,Chest pain,Asthma Attack,Moderate
+P369,13,Male,113,97,86,99,36.7,Fever,Stroke,Severe
+P370,90,Male,133,153,95,87,39.9,Chest pain,Fever,Mild
+P371,30,Male,86,96,109,96,39.8,Shortness of breath,Pneumonia,Moderate
+P372,23,Male,66,152,103,98,38.4,Cough,Stroke,Severe
+P373,63,Male,125,160,103,87,39.6,Chest pain,Pneumonia,Moderate
+P374,48,Male,82,100,61,86,39.9,Dizziness,Fever,Severe
+P375,62,Male,148,122,77,86,38.4,Shortness of breath,Asthma Attack,Moderate
+P376,33,Female,141,91,110,91,38,Fatigue,Asthma Attack,Severe
+P377,7,Male,121,135,107,88,37.5,Fatigue,Fever,Severe
+P378,2,Female,110,120,105,91,36.1,Cough,Heart Attack,Mild
+P379,27,Male,96,99,85,93,37.9,Chest pain,Asthma Attack,Severe
+P380,57,Male,130,92,82,89,39.6,Fever,Asthma Attack,Severe
+P381,17,Female,114,123,87,94,38.4,Chest pain,Asthma Attack,Moderate
+P382,4,Male,93,173,61,92,37.3,Chest pain,Asthma Attack,Severe
+P383,39,Male,149,168,78,93,38.2,Dizziness,Pneumonia,Moderate
+P384,42,Female,71,160,68,98,37.1,Cough,Stroke,Mild
+P385,45,Female,129,144,98,97,36.6,Shortness of breath,Heart Attack,Mild
+P386,23,Female,64,99,97,86,37.8,Cough,Heart Attack,Severe
+P387,42,Female,92,160,84,88,39.9,Cough,Pneumonia,Mild
+P388,38,Female,110,148,117,85,37,Cough,Fever,Mild
+P389,21,Male,147,145,70,88,36.8,Shortness of breath,Asthma Attack,Moderate
+P390,10,Female,97,142,108,94,38.1,Dizziness,Pneumonia,Moderate
+P391,55,Female,86,179,94,88,39.3,Shortness of breath,Heart Attack,Severe
+P392,17,Female,64,113,106,89,39,Fever,Fever,Severe
+P393,44,Female,79,130,117,87,40,Dizziness,Heart Attack,Severe
+P394,56,Female,62,151,75,98,36.5,Fever,Stroke,Moderate
+P395,75,Female,129,130,92,95,37.2,Cough,Stroke,Mild
+P396,63,Female,136,103,112,94,39.4,Fever,Stroke,Moderate
+P397,83,Male,109,124,113,86,37.2,Fatigue,Heart Attack,Severe
+P398,13,Male,79,126,118,99,37,Shortness of breath,Pneumonia,Moderate
+P399,10,Female,81,111,65,92,38.5,Fever,Stroke,Mild
+P400,10,Female,65,145,99,95,37.8,Fever,Heart Attack,Severe
+P401,77,Female,84,108,76,93,39.6,Chest pain,Pneumonia,Severe
+P402,34,Female,111,164,91,94,37.3,Dizziness,Heart Attack,Severe
+P403,86,Male,104,136,73,97,39.6,Dizziness,Pneumonia,Mild
+P404,32,Male,141,153,64,92,37.8,Chest pain,Fever,Severe
+P405,7,Female,132,178,97,85,38.8,Shortness of breath,Pneumonia,Moderate
+P406,57,Female,67,91,116,89,38,Fatigue,Pneumonia,Severe
+P407,44,Female,66,173,118,88,39.8,Dizziness,Stroke,Severe
+P408,41,Female,126,145,80,91,39,Chest pain,Fever,Moderate
+P409,41,Female,127,100,115,94,36.7,Dizziness,Fever,Severe
+P410,35,Female,128,146,72,86,39,Shortness of breath,Stroke,Severe
+P411,32,Female,103,102,111,89,39.6,Chest pain,Heart Attack,Mild
+P412,14,Female,61,178,104,88,37.8,Cough,Fever,Moderate
+P413,75,Male,82,165,101,96,39.1,Shortness of breath,Pneumonia,Severe
+P414,64,Female,133,158,86,96,38.8,Fever,Stroke,Moderate
+P415,61,Female,82,135,65,91,36.9,Dizziness,Heart Attack,Severe
+P416,15,Male,149,171,111,88,37.1,Fever,Heart Attack,Mild
+P417,16,Male,94,104,78,88,39.4,Cough,Stroke,Severe
+P418,55,Female,80,177,72,90,39.9,Fever,Pneumonia,Mild
+P419,71,Male,91,131,60,85,39.7,Fever,Heart Attack,Severe
+P420,5,Male,81,143,77,96,37.2,Fatigue,Stroke,Severe
+P421,64,Female,98,98,69,99,36.6,Cough,Asthma Attack,Mild
+P422,70,Female,147,139,95,89,39,Fever,Fever,Severe
+P423,23,Female,146,157,104,97,37.4,Fatigue,Asthma Attack,Severe
+P424,41,Female,96,91,107,89,39.1,Fatigue,Asthma Attack,Severe
+P425,50,Female,148,142,66,98,39.8,Fever,Asthma Attack,Moderate
+P426,80,Female,64,135,78,87,37.2,Fever,Stroke,Severe
+P427,63,Female,98,178,77,95,37,Shortness of breath,Asthma Attack,Mild
+P428,55,Male,138,174,78,94,38.5,Chest pain,Heart Attack,Severe
+P429,75,Female,68,90,110,95,37,Chest pain,Heart Attack,Moderate
+P430,2,Female,116,104,111,85,39.3,Chest pain,Heart Attack,Moderate
+P431,16,Female,86,134,69,89,38,Dizziness,Fever,Mild
+P432,68,Male,97,173,72,87,39,Dizziness,Pneumonia,Severe
+P433,22,Female,123,118,86,87,37.3,Cough,Stroke,Severe
+P434,56,Female,83,169,114,89,38.2,Fatigue,Stroke,Severe
+P435,6,Female,130,109,107,87,36.4,Cough,Asthma Attack,Mild
+P436,50,Female,105,102,78,93,37.7,Chest pain,Asthma Attack,Moderate
+P437,62,Male,77,172,60,89,36.3,Cough,Fever,Moderate
+P438,53,Male,94,134,84,91,38.4,Fever,Pneumonia,Mild
+P439,31,Male,104,167,104,95,38.4,Shortness of breath,Stroke,Severe
+P440,8,Male,113,109,81,93,36.9,Dizziness,Fever,Mild
+P441,56,Male,134,104,111,85,37.1,Fever,Asthma Attack,Mild
+P442,61,Male,94,151,103,89,39,Dizziness,Heart Attack,Mild
+P443,60,Male,110,170,62,99,37.7,Fever,Stroke,Severe
+P444,84,Male,140,114,69,91,39.8,Fatigue,Pneumonia,Severe
+P445,60,Female,135,132,81,92,39,Fatigue,Heart Attack,Severe
+P446,21,Female,99,103,60,90,38.3,Fatigue,Fever,Mild
+P447,43,Male,103,140,71,92,38.1,Cough,Heart Attack,Severe
+P448,65,Female,76,107,109,85,38.8,Fatigue,Stroke,Moderate
+P449,33,Male,96,152,73,89,38.4,Chest pain,Pneumonia,Severe
+P450,62,Female,147,149,63,99,36.9,Shortness of breath,Fever,Mild
+P451,34,Female,109,109,63,85,36.9,Chest pain,Fever,Moderate
+P452,6,Female,119,154,98,98,38.1,Dizziness,Fever,Mild
+P453,4,Male,114,144,96,94,38.6,Fever,Asthma Attack,Moderate
+P454,83,Male,146,153,90,90,39.4,Chest pain,Heart Attack,Mild
+P455,2,Female,102,159,110,86,37.7,Shortness of breath,Fever,Moderate
+P456,33,Female,124,112,68,99,37.9,Chest pain,Stroke,Mild
+P457,61,Male,98,113,119,86,38.2,Fever,Heart Attack,Mild
+P458,33,Female,108,174,70,85,39.5,Fever,Fever,Severe
+P459,28,Female,83,140,118,99,36.7,Cough,Asthma Attack,Mild
+P460,43,Male,133,146,92,98,36.7,Shortness of breath,Stroke,Moderate
+P461,80,Male,146,177,66,85,37.8,Cough,Pneumonia,Moderate
+P462,44,Female,121,105,100,93,38.4,Fever,Stroke,Mild
+P463,66,Female,109,167,69,95,36,Chest pain,Fever,Mild
+P464,11,Male,60,142,83,86,39.7,Cough,Asthma Attack,Mild
+P465,39,Male,91,138,92,91,37.9,Cough,Heart Attack,Severe
+P466,76,Female,72,100,109,98,39.5,Cough,Asthma Attack,Moderate
+P467,46,Female,119,127,92,86,36.9,Shortness of breath,Heart Attack,Mild
+P468,62,Male,143,133,98,98,36.2,Dizziness,Pneumonia,Mild
+P469,79,Male,86,117,80,85,37.7,Chest pain,Stroke,Mild
+P470,88,Female,88,143,68,95,36.6,Chest pain,Asthma Attack,Severe
+P471,71,Male,104,145,99,86,39.4,Fatigue,Pneumonia,Moderate
+P472,86,Female,124,146,80,91,38.3,Chest pain,Stroke,Moderate
+P473,63,Female,122,161,108,97,37.5,Dizziness,Heart Attack,Moderate
+P474,34,Female,86,135,65,98,37.7,Fever,Pneumonia,Mild
+P475,43,Female,148,141,81,85,38,Dizziness,Fever,Moderate
+P476,41,Male,120,161,112,98,39.8,Dizziness,Fever,Severe
+P477,23,Male,110,133,74,86,36.5,Fatigue,Pneumonia,Moderate
+P478,50,Male,115,172,114,97,38.7,Fever,Heart Attack,Mild
+P479,61,Male,105,91,114,85,39.1,Chest pain,Heart Attack,Mild
+P480,39,Male,80,145,94,98,36.2,Chest pain,Pneumonia,Mild
+P481,22,Female,97,152,113,96,36.4,Cough,Fever,Mild
+P482,35,Female,69,134,106,96,37.1,Fatigue,Pneumonia,Moderate
+P483,52,Female,61,144,73,89,38.1,Fatigue,Stroke,Mild
+P484,66,Female,135,117,84,86,38.7,Shortness of breath,Heart Attack,Severe
+P485,74,Female,66,163,89,85,36.5,Shortness of breath,Asthma Attack,Moderate
+P486,84,Male,64,94,103,99,39.2,Fever,Pneumonia,Severe
+P487,33,Female,72,170,94,95,36.2,Fatigue,Heart Attack,Mild
+P488,44,Male,142,137,89,98,37.8,Chest pain,Pneumonia,Moderate
+P489,33,Male,90,129,116,94,38.6,Cough,Stroke,Moderate
+P490,7,Male,75,165,103,96,36.4,Cough,Asthma Attack,Moderate
+P491,43,Male,85,164,100,88,36.9,Shortness of breath,Asthma Attack,Mild
+P492,33,Male,113,113,77,95,37.2,Fatigue,Stroke,Mild
+P493,17,Female,111,138,72,97,39,Fatigue,Stroke,Mild
+P494,12,Female,65,149,86,94,39.4,Fatigue,Asthma Attack,Severe
+P495,53,Male,103,140,70,90,38,Shortness of breath,Pneumonia,Moderate
+P496,16,Male,86,169,115,91,36.4,Fever,Pneumonia,Mild
+P497,32,Female,89,93,97,89,39.1,Dizziness,Pneumonia,Moderate
+P498,17,Male,83,137,108,91,38.6,Fatigue,Fever,Moderate
+P499,81,Female,78,117,85,91,38.5,Cough,Heart Attack,Moderate
+P500,24,Female,123,118,79,94,36.6,Chest pain,Stroke,Moderate
+P501,22,Male,79,140,88,93,38.1,Fatigue,Heart Attack,Severe
+P502,41,Male,108,159,96,95,37.2,Dizziness,Asthma Attack,Mild
+P503,23,Female,97,105,93,89,37.6,Shortness of breath,Heart Attack,Mild
+P504,53,Female,78,110,104,93,38.9,Shortness of breath,Stroke,Severe
+P505,31,Female,138,121,89,96,39,Cough,Heart Attack,Moderate
+P506,72,Male,73,115,83,92,38.5,Shortness of breath,Asthma Attack,Moderate
+P507,80,Male,109,105,66,99,38.2,Fatigue,Pneumonia,Mild
+P508,32,Male,119,100,106,90,36.6,Dizziness,Pneumonia,Moderate
+P509,50,Female,125,96,98,89,38.2,Chest pain,Stroke,Mild
+P510,8,Male,118,123,82,98,37.3,Fatigue,Heart Attack,Severe
+P511,78,Male,105,172,86,88,38.3,Fever,Heart Attack,Severe
+P512,54,Female,64,172,84,92,38.3,Fatigue,Asthma Attack,Moderate
+P513,54,Female,148,140,91,95,36.8,Chest pain,Stroke,Moderate
+P514,26,Female,84,90,65,94,36.3,Shortness of breath,Stroke,Moderate
+P515,83,Male,111,125,117,99,37,Chest pain,Heart Attack,Severe
+P516,27,Male,72,127,106,85,39.3,Chest pain,Fever,Severe
+P517,84,Female,85,127,71,95,38.8,Cough,Stroke,Moderate
+P518,70,Male,78,107,72,98,37.4,Chest pain,Asthma Attack,Mild
+P519,44,Female,117,129,95,87,37.6,Chest pain,Heart Attack,Mild
+P520,64,Female,82,97,75,91,38.9,Shortness of breath,Heart Attack,Severe
+P521,48,Female,129,99,106,91,37.9,Cough,Pneumonia,Mild
+P522,36,Female,123,161,93,93,38.6,Fever,Asthma Attack,Moderate
+P523,57,Male,102,131,76,95,38.4,Fatigue,Stroke,Severe
+P524,78,Female,97,124,111,96,38.2,Cough,Stroke,Moderate
+P525,71,Male,126,170,80,85,37.6,Chest pain,Stroke,Mild
+P526,87,Male,140,95,70,85,39,Fatigue,Fever,Moderate
+P527,82,Male,75,131,99,85,39.2,Fatigue,Stroke,Severe
+P528,59,Male,96,146,108,86,37.2,Dizziness,Fever,Moderate
+P529,40,Male,116,157,117,90,37.6,Fatigue,Stroke,Moderate
+P530,23,Male,69,174,82,88,39.3,Fever,Fever,Mild
+P531,22,Female,104,113,63,96,37.7,Chest pain,Stroke,Severe
+P532,33,Female,100,137,118,88,37.6,Chest pain,Asthma Attack,Moderate
+P533,38,Female,98,160,116,87,39.9,Chest pain,Asthma Attack,Moderate
+P534,2,Female,130,112,85,88,37,Shortness of breath,Stroke,Moderate
+P535,85,Female,124,177,84,89,38.6,Chest pain,Pneumonia,Severe
+P536,49,Male,140,121,72,95,37.3,Fatigue,Stroke,Severe
+P537,60,Male,127,179,114,85,38.3,Cough,Asthma Attack,Moderate
+P538,15,Female,133,146,77,91,37.6,Shortness of breath,Fever,Severe
+P539,66,Male,87,132,103,89,39.4,Dizziness,Heart Attack,Severe
+P540,83,Female,75,103,61,97,36.5,Fatigue,Fever,Mild
+P541,73,Male,85,176,115,88,38.5,Shortness of breath,Asthma Attack,Mild
+P542,4,Male,94,177,100,98,37.9,Cough,Stroke,Moderate
+P543,88,Female,144,178,85,95,39.9,Shortness of breath,Heart Attack,Severe
+P544,88,Male,110,93,119,87,36.8,Fatigue,Heart Attack,Severe
+P545,55,Male,101,107,93,92,39.5,Shortness of breath,Pneumonia,Mild
+P546,86,Male,114,151,119,98,38.2,Chest pain,Fever,Severe
+P547,33,Male,115,91,86,95,39.5,Shortness of breath,Asthma Attack,Mild
+P548,22,Male,119,131,110,93,38.6,Shortness of breath,Stroke,Moderate
+P549,17,Female,97,129,102,98,38.4,Shortness of breath,Fever,Mild
+P550,21,Female,111,119,92,85,39.3,Cough,Heart Attack,Severe
+P551,84,Male,118,164,100,94,37.3,Shortness of breath,Heart Attack,Moderate
+P552,41,Male,68,132,90,92,39.2,Chest pain,Pneumonia,Mild
+P553,21,Female,61,125,115,94,37.9,Chest pain,Stroke,Moderate
+P554,80,Female,70,124,114,88,37.6,Shortness of breath,Heart Attack,Moderate
+P555,18,Male,63,104,83,88,37.7,Fatigue,Pneumonia,Severe
+P556,67,Male,117,170,76,91,37.8,Fever,Heart Attack,Moderate
+P557,48,Female,125,122,71,96,38.4,Fever,Heart Attack,Severe
+P558,21,Female,77,132,78,91,37.7,Fatigue,Heart Attack,Severe
+P559,68,Male,112,148,111,92,38.7,Fatigue,Fever,Mild
+P560,66,Male,120,161,74,92,39.8,Dizziness,Heart Attack,Severe
+P561,81,Male,87,155,118,99,38.1,Dizziness,Asthma Attack,Moderate
+P562,78,Female,90,95,111,92,37.4,Fatigue,Stroke,Moderate
+P563,33,Male,61,131,104,96,38.1,Chest pain,Stroke,Moderate
+P564,71,Male,61,135,113,99,37.1,Fatigue,Fever,Severe
+P565,66,Female,105,138,86,90,36.3,Cough,Fever,Moderate
+P566,24,Male,87,112,71,91,39.4,Shortness of breath,Fever,Moderate
+P567,31,Male,96,92,105,95,36.5,Cough,Asthma Attack,Severe
+P568,47,Female,133,127,113,90,36.4,Fatigue,Asthma Attack,Moderate
+P569,70,Female,122,101,72,95,38.8,Chest pain,Stroke,Severe
+P570,16,Female,120,161,81,90,37.9,Shortness of breath,Stroke,Mild
+P571,9,Male,76,150,114,95,39.6,Fever,Stroke,Mild
+P572,41,Female,133,96,71,96,39.8,Dizziness,Fever,Moderate
+P573,8,Female,149,166,108,92,38.7,Fatigue,Pneumonia,Mild
+P574,62,Female,106,135,95,95,39.4,Fever,Heart Attack,Severe
+P575,48,Male,66,157,102,86,37.3,Shortness of breath,Heart Attack,Mild
+P576,9,Male,93,106,117,85,37.1,Fever,Fever,Moderate
+P577,3,Female,99,145,99,86,38.2,Shortness of breath,Asthma Attack,Moderate
+P578,85,Female,70,147,74,93,38,Fatigue,Asthma Attack,Severe
+P579,24,Female,72,116,95,92,36.7,Fatigue,Asthma Attack,Severe
+P580,55,Female,141,161,62,86,37.2,Fever,Stroke,Mild
+P581,50,Female,111,116,100,87,37.2,Dizziness,Fever,Severe
+P582,8,Female,104,134,83,94,36.5,Chest pain,Asthma Attack,Mild
+P583,88,Male,109,149,75,86,36,Chest pain,Asthma Attack,Moderate
+P584,37,Female,117,126,67,87,37.8,Chest pain,Asthma Attack,Severe
+P585,35,Female,104,111,87,99,36.1,Cough,Stroke,Moderate
+P586,6,Female,103,154,64,88,39.9,Cough,Heart Attack,Severe
+P587,60,Female,139,144,82,95,39,Fever,Asthma Attack,Mild
+P588,54,Male,67,165,107,91,38.8,Dizziness,Fever,Severe
+P589,15,Female,84,172,79,91,37.9,Shortness of breath,Stroke,Severe
+P590,53,Male,61,163,84,95,39,Dizziness,Asthma Attack,Severe
+P591,34,Male,104,174,93,93,38.4,Dizziness,Heart Attack,Moderate
+P592,9,Female,88,101,62,95,37,Dizziness,Heart Attack,Severe
+P593,28,Male,96,163,62,94,38.5,Cough,Heart Attack,Mild
+P594,22,Female,127,128,80,86,37.6,Fever,Stroke,Moderate
+P595,27,Male,63,169,66,89,37.2,Fever,Stroke,Mild
+P596,27,Female,127,90,83,88,40,Cough,Stroke,Moderate
+P597,59,Female,79,178,69,87,36,Chest pain,Stroke,Severe
+P598,71,Female,101,111,63,96,37.5,Fever,Stroke,Mild
+P599,48,Male,143,166,70,98,39.4,Chest pain,Asthma Attack,Severe
+P600,24,Female,128,147,69,96,39.9,Dizziness,Heart Attack,Moderate
+P601,8,Female,122,138,100,85,36.2,Chest pain,Stroke,Mild
+P602,63,Male,98,114,89,85,37.4,Shortness of breath,Fever,Moderate
+P603,21,Male,88,177,107,95,36.8,Cough,Stroke,Severe
+P604,50,Male,84,179,90,97,39.9,Cough,Fever,Severe
+P605,54,Male,91,98,108,93,36.9,Cough,Pneumonia,Severe
+P606,78,Male,69,144,75,95,39.7,Fatigue,Pneumonia,Moderate
+P607,85,Female,96,133,119,88,38.3,Fever,Heart Attack,Severe
+P608,23,Male,95,168,76,91,38.2,Shortness of breath,Heart Attack,Moderate
+P609,33,Male,98,153,68,96,38.3,Fever,Fever,Moderate
+P610,90,Male,121,135,103,85,37.5,Cough,Pneumonia,Mild
+P611,88,Male,139,110,73,90,39.2,Fatigue,Stroke,Severe
+P612,43,Male,77,105,117,98,37.2,Dizziness,Heart Attack,Mild
+P613,33,Male,96,121,65,90,37.8,Dizziness,Heart Attack,Mild
+P614,1,Female,85,158,83,98,36.6,Chest pain,Pneumonia,Severe
+P615,65,Male,87,127,91,87,38,Fatigue,Heart Attack,Mild
+P616,28,Male,135,151,82,94,38.9,Cough,Stroke,Severe
+P617,48,Male,144,90,78,96,38.5,Fever,Asthma Attack,Moderate
+P618,65,Male,98,175,97,91,37.4,Fever,Pneumonia,Moderate
+P619,78,Male,85,117,84,91,38.8,Dizziness,Pneumonia,Mild
+P620,36,Male,129,149,96,85,36.7,Cough,Pneumonia,Moderate
+P621,69,Male,116,164,111,85,37.6,Dizziness,Pneumonia,Severe
+P622,37,Male,142,106,78,87,39.3,Shortness of breath,Pneumonia,Moderate
+P623,9,Male,108,143,80,95,37.9,Cough,Fever,Severe
+P624,12,Female,116,137,75,94,37.2,Shortness of breath,Asthma Attack,Severe
+P625,77,Male,73,115,69,96,37.3,Chest pain,Asthma Attack,Mild
+P626,30,Male,60,177,109,87,39.5,Chest pain,Asthma Attack,Severe
+P627,80,Male,99,112,76,89,36.2,Fatigue,Heart Attack,Moderate
+P628,49,Female,146,102,113,91,36.9,Fatigue,Asthma Attack,Severe
+P629,80,Male,126,157,113,96,39,Fatigue,Asthma Attack,Mild
+P630,60,Male,100,157,114,99,36,Fever,Heart Attack,Severe
+P631,14,Female,71,133,114,98,37.6,Chest pain,Stroke,Mild
+P632,32,Male,126,97,86,88,38.8,Chest pain,Asthma Attack,Mild
+P633,51,Female,63,179,72,86,36.3,Dizziness,Heart Attack,Mild
+P634,58,Male,140,175,117,96,39,Cough,Asthma Attack,Mild
+P635,82,Female,141,134,87,99,37.4,Dizziness,Pneumonia,Moderate
+P636,11,Male,90,103,99,95,36.6,Fatigue,Pneumonia,Severe
+P637,49,Female,99,127,94,92,37.4,Fatigue,Heart Attack,Severe
+P638,51,Female,148,151,83,89,39.5,Dizziness,Pneumonia,Mild
+P639,31,Male,86,149,112,98,36.2,Fever,Stroke,Severe
+P640,60,Female,146,147,60,86,38,Fatigue,Fever,Severe
+P641,67,Female,148,137,88,93,40,Dizziness,Asthma Attack,Severe
+P642,24,Female,117,97,102,87,36.4,Fatigue,Stroke,Severe
+P643,74,Female,112,154,94,90,39.8,Fatigue,Fever,Severe
+P644,51,Male,76,125,115,99,39.8,Cough,Pneumonia,Severe
+P645,67,Male,83,169,71,93,39.1,Fatigue,Heart Attack,Severe
+P646,8,Female,132,148,60,97,36.9,Shortness of breath,Fever,Moderate
+P647,81,Female,102,174,115,86,36.7,Fatigue,Stroke,Severe
+P648,25,Female,120,125,102,95,37.4,Fatigue,Asthma Attack,Moderate
+P649,65,Female,64,179,80,91,39.7,Chest pain,Fever,Moderate
+P650,57,Female,134,114,81,87,36.7,Fatigue,Fever,Severe
+P651,46,Male,130,174,88,86,37.6,Cough,Fever,Severe
+P652,11,Male,105,126,84,85,38.7,Fatigue,Asthma Attack,Severe
+P653,31,Male,136,99,105,96,36.2,Cough,Pneumonia,Moderate
+P654,61,Female,63,148,112,86,37,Fever,Heart Attack,Severe
+P655,2,Male,92,145,78,94,36.7,Fatigue,Fever,Severe
+P656,10,Female,89,172,72,94,38.8,Cough,Stroke,Severe
+P657,17,Male,143,118,85,99,37.4,Chest pain,Pneumonia,Severe
+P658,56,Female,136,135,71,98,39.7,Dizziness,Heart Attack,Severe
+P659,80,Male,66,109,89,85,36.6,Fatigue,Asthma Attack,Mild
+P660,62,Female,60,165,116,89,38.5,Fatigue,Fever,Moderate
